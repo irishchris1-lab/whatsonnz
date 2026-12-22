@@ -1,0 +1,45 @@
+name: National directory
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '23 16 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: national-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: irishchris1-lab/Wellington-events
+          ref: main
+          path: guides
+          sparse-checkout: editions
+          persist-credentials: false
+      - run: |
+          python3 build.py guides
+          mkdir public
+          cp index.html public/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
