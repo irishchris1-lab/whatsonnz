@@ -13,7 +13,19 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
     steps:
+      - name: Check national Pages destination
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Verify the national hostname
+        env:
+          DOMAIN: ${{ steps.pages.outputs.host }}
+        run: |
+          echo "Configured host is $DOMAIN"
+          test "$DOMAIN" = "whatsonnz.co.nz"
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
