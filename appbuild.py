@@ -1,41 +1,29 @@
 """Assemble only published city editions into the national Pages artifact."""
 from pathlib import Path
 from html import escape
-import hashlib, json, re, shutil, struct, sys, zlib
+import hashlib, json, re, shutil, sys
 from build import HERE, directory, editions
 from publish import publish
 
 root, out = map(Path,sys.argv[1:])
 directory(root) # validate canonical URLs
 (out/'app').mkdir(parents=True)
-for name in ['index.html','install.js','app.css','app.js']:
+for name in ['index.html','install.js','install.css','app.css','app.js']:
     shutil.copy(HERE/name,out/name)
 
-def icon(n):
-    # Opaque calendar mark, drawn in the maskable safe zone.
-    def chunk(k,b):
-        return struct.pack('>I',len(b))+k+b+struct.pack('>I',zlib.crc32(k+b))
-    def pixel(x,y):
-        if 24<=x<76 and 28<=y<74:
-            if y<41: return 'ffbd86'
-            if any((x-i)**2+(y-j)**2<10 for i in (37,50,63) for j in (51,63)):
-                return '993c2b'
-            return 'fff9e9'
-        if (33<=x<39 or 61<=x<67) and 21<=y<28: return 'fff9e9'
-        return '993c2b'
-    raw=b''.join(b'\0'+bytes.fromhex(''.join(pixel(x*100/n,y*100/n) for x in range(n))) for y in range(n))
-    return b'\x89PNG\r\n\x1a\n'+chunk(b'IHDR',struct.pack('>IIBBBBB',n,n,8,2,0,0,0))+chunk(b'IDAT',zlib.compress(raw))+chunk(b'IEND',b'')
-
-for n in (180,192,512): (out/f'icon{n}.png').write_bytes(icon(n))
+for n in (180,192,512):
+    shutil.copy(HERE/'artwork'/f'pin{n}.png', out/f'pin{n}.png')
+    # Keep existing icon URLs working for older installed clients.
+    shutil.copy(out/f'pin{n}.png', out/f'icon{n}.png')
 manifest=dict(name='What’s On NZ',short_name='What’s On NZ',id='/app/',start_url='/app/',scope='/',display='standalone',
-              background_color='#f8f6ef',theme_color='#993c2b',icons=[
-              dict(src=f'/icon{n}.png',sizes=f'{n}x{n}',type='image/png',purpose='any maskable') for n in (192,512)])
+              background_color='#f8f6ef',theme_color='#073e42',icons=[
+              dict(src=f'/pin{n}.png',sizes=f'{n}x{n}',type='image/png',purpose=purpose) for n in (192,512) for purpose in ('any','maskable')])
 (out/'manifest.webmanifest').write_text(json.dumps(manifest))
 shared=root/'js'
 edition=(shared/'edition.js').read_text()
 assert 'startsWith(EDITION.base)' in edition
 edition=edition.replace('startsWith(EDITION.base)',"startsWith('/app/'+EDITION.id+'/')")
-planner=(shared/'planner.js').read_text()
+planner=(shared/'planner.js').read_text().replace('Install web app','Add to home screen')
 # Bundle the same navigation without importing the guide's planner state.
 (out/'menu.js').write_text(planner.split('// Shared platform menu (also bundled independently for the directory and app).\n',1)[1])
 young=re.search(r'function forYoung\(ev\) \{.*?\n\}',planner,re.S).group()

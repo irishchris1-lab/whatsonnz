@@ -2,9 +2,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>What’s On NZ | Plan your day out</title>
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f8f6ef">
-<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icon180.png">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/pin180.png">
 <link rel="stylesheet" href="/app.css"><script src="/menu.js" defer></script>
 <script src="/install.js" defer></script>
+<link rel="icon" href="/pin192.png">
+<link rel="stylesheet" href="/install.css">
 </head><body>
 <header><a href="/">What’s On <b>NZ</b></a><a href="/app/?choose" id="city">Cities ↗</a></header>
 <aside id="status" role="status"></aside>

@@ -10,9 +10,9 @@ window.addEventListener('load',()=>{
   const click=label=>Array.from(drawer.querySelectorAll('.row')).find(el=>el.firstChild.textContent===label).click();
   btn.click();
   if(!drawer.open || !btn.getClientRects().length) return;
-  click('Install web app');
+  click('Add to home screen');
   const help=q('dialog[open] form[method="dialog"] button');
-  if(!help || drawer.open) return;
+  if(!help || drawer.open || !q('#install-help li') || !q('#install-help img')) return;
   help.click();
   btn.click();
   click('Contact us');

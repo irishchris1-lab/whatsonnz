@@ -36,6 +36,7 @@ def publish(root,out,cities):
                     code=code[:code.index('  let firebaseReady')]+'  const firebaseReady = false;\n'+code[code.index('  const EVENT_TYPE_MAP'):]
                     code=code[:code.index('  function loadFirestoreEvents()')]+code[code.index('  function showToast('):]
                 if name=='planner':
+                    code=code.replace('Install web app','Add to home screen')
                     code=re.sub(r"(?m)^.*byID\('installGuide'\).*?$",'',code)
                 if name=='edition':
                     code=code.split('// Shared Firebase')[0]
@@ -46,7 +47,8 @@ def publish(root,out,cities):
                 page=f.read_text().replace('welly-theme','whatsonnz-theme')
                 page=re.sub(r'<script src="https://www.gstatic.com/firebasejs/[^"]+"></script>','',page)
                 page=re.sub(r"<script>\s+if \('serviceWorker' in navigator\).*?</script>",'<script src="/install.js" defer></script>',page,flags=re.S)
-                page=page.replace('href="manifest.json"','href="/manifest.webmanifest"').replace('icons/apple-touch-icon.png','/icon180.png').replace('icons/favicon-32.png','/icon192.png').replace('icons/icon-192.png','/icon192.png').replace(base+'icons/icon-512.png','/icon512.png')
+                page=page.replace('</head>','<link rel="stylesheet" href="/install.css"></head>')
+                page=page.replace('href="manifest.json"','href="/manifest.webmanifest"').replace('icons/apple-touch-icon.png','/pin180.png').replace('icons/favicon-32.png','/pin192.png').replace('icons/icon-192.png','/pin192.png').replace(base+'icons/icon-512.png','/pin512.png')
                 page=re.sub(r'<details class="join" id="join">.*?</details>','<div id="join" hidden></div>',page,flags=re.S)
                 page=re.sub(r'<div id="installBanner".*?(?=<nav class="guides")', '',page,flags=re.S)
                 page=page.replace('<button id="installGuide" hidden>Add to home screen</button>',f'<a href="/app/{key}/">Plan outings</a>')

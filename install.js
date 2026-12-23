@@ -5,7 +5,7 @@
     if (!matchMedia('(display-mode: standalone)').matches && !navigator.standalone) {
       const link=document.createElement('button');
       link.dataset.install='';
-      link.textContent='Install web app';
+      link.textContent='Add to home screen';
       link.className='action';
       document.querySelector('header').after(link);
       link.addEventListener('click',()=>link.hidden=true);
@@ -24,7 +24,12 @@
     try{document.documentElement.dataset.theme=localStorage.getItem('whatsonnz-theme')||'day'}catch{}
   }
   const standalone=matchMedia('(display-mode: standalone)');
-  const installed=()=>standalone.matches||navigator.standalone;
+  let completed=false;
+  const installed=()=>completed||standalone.matches||navigator.standalone;
+  function sync(){
+    document.documentElement.classList.toggle('won-installed',!!installed());
+    if(installed())remove();
+  }
   const apple=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1;
   let promptEvent, declined=false, active=0, interacted=false, saved=false;
   try{declined=!!localStorage.getItem('won-dismiss')}catch{}
@@ -40,15 +45,15 @@
     const bar=document.createElement('aside');
     bar.id='install-offer';
     bar.setAttribute('aria-label','What’s On NZ');
-    bar.style.cssText='position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + '+(document.querySelector('#editionConfig')?'84':'14')+'px);left:50%;transform:translateX(-50%);display:flex;align-items:center;max-width:95%;width:max-content;border-radius:30px;box-shadow:0 3px 18px #0003;background:var(--ink);color:var(--paper);padding:3px 5px;z-index:10;';
-    bar.innerHTML='<button data-install>＋ Install What’s On NZ</button><button aria-label="Dismiss installation offer">×</button>';
-    for(const b of bar.children)b.style.cssText='background:transparent;border:none;font:600 15px system-ui;min-height:44px;min-width:44px;cursor:pointer;padding:0 12px;color:inherit;margin:0;';
+    bar.innerHTML='<img src="/pin192.png" width="46" height="46" alt=""><div><b>What’s On NZ</b><small>Your guide in one tap</small></div>'+
+      '<button data-install>'+(promptEvent?'Install':'How to add')+'</button><button class="close-offer" aria-label="Dismiss installation offer">×</button>';
     bar.lastChild.onclick=dismiss;
     document.body.append(bar);
   }
   window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();promptEvent=event;offer()});
-  window.addEventListener('appinstalled',()=>{promptEvent=null;remove();document.querySelectorAll('[data-install]').forEach(el=>el.hidden=true)});
-  standalone.addEventListener?.('change',()=>{if(installed())remove()});
+  window.addEventListener('appinstalled',()=>{completed=true;promptEvent=null;sync();document.querySelector('#install-help')?.close()});
+  standalone.addEventListener?.('change',sync);
+  sync();
   window.addEventListener('outing-saved',()=>{saved=true;offer()});
   for(const type of ['pointerdown','keydown','scroll']){
     window.addEventListener(type,()=>{interacted=true},{once:true,passive:true});
@@ -60,18 +65,52 @@
   document.addEventListener('visibilitychange',offer);
   document.addEventListener('click',async event=>{
     if(!event.target.closest('[data-install]')||installed())return;
+    const city=document.querySelector('#editionConfig');
+    if(city)try{localStorage.setItem('won-city',JSON.parse(city.textContent).id)}catch{}
     dismiss();
     if(promptEvent){
       const prompt=promptEvent;promptEvent=null;
       try{await prompt.prompt();return}catch{}
     }
-    const dialog=document.createElement('dialog');
-    dialog.style.cssText='margin:auto;padding:24px;width:min(90%,370px);border:1px solid var(--line);background:var(--paper);color:var(--ink);font:16px/1.6 system-ui';
-    dialog.innerHTML='<strong>Keep What’s On NZ handy</strong><p style="margin:16px 0">'+
-      (apple?'Open this page in Safari. Tap Share → Add to Home Screen. Turn on Open as Web App if shown, then tap Add.':
-      /Android/.test(navigator.userAgent)?'Open this page in Chrome. Tap ⋮ → Add to Home screen → Install. If only Create shortcut appears, open the city guide first and try again.':
-      'In Chrome or Edge, look for the install icon in the address bar or the Install option in the browser menu.')+
-      '</p><form method="dialog"><button style="background:var(--accent);color:var(--paper);padding:12px 20px;border:none;font:inherit">Got it</button></form>';
-    document.body.append(dialog);dialog.onclose=()=>dialog.remove();dialog.showModal();
+    instructions();
   });
+  function instructions(){
+    const ua=navigator.userAgent;
+    const android=/Android/.test(ua);
+    const embedded=/Instagram|FBAN|FBAV|; wv\)/i.test(ua);
+    const samsung=/SamsungBrowser/i.test(ua);
+    let steps, note='';
+    if(embedded){
+      steps=['Open the <b>⋯</b> menu in this browser.', 'Choose <b>Open in '+(apple?'Safari':'browser')+'</b>.', 'Tap <b>☰</b> on What’s On NZ and choose <b>Add to home screen</b>.'];
+    }else if(apple){
+      steps=['Tap the <b>Share</b> button in Safari.', 'Choose <b>Add to Home Screen</b>.', 'Turn on <b>Open as Web App</b> if shown, then tap <b>Add</b>.'];
+      if(/CriOS|FxiOS|EdgiOS/.test(ua)) steps[0]='Open this page in <b>Safari</b> and tap <b>Share</b>.';
+    }else if(samsung){
+      steps=['Tap <b>☰</b> in Samsung Internet.', 'Choose <b>Add page to</b> → <b>Home screen</b>.', 'Tap <b>Add</b> to confirm.'];
+    }else if(android){
+      steps=['Tap the <b>⋮</b> browser menu at the top right.', 'Choose <b>Add to Home screen</b> or <b>Install app</b>.', 'Tap <b>Install</b> to confirm.'];
+      note='If you see Create shortcut, it adds a link that opens in your browser.';
+      if(/Firefox|EdgA/.test(ua))steps[0]='Open your browser’s <b>menu</b>.';
+    }else if(/Macintosh/.test(ua)&&/Safari/.test(ua)&&!/Chrome/.test(ua)){
+      steps=['Choose <b>File</b> → <b>Add to Dock</b> in Safari.', 'Select <b>Add</b>.'];
+    }else{
+      steps=['In Chrome or Edge, look for the <b>install icon</b> in the address bar.', 'Select <b>Install</b> to confirm.'];
+      note='If the option is missing, check your apps for What’s On NZ or try a supported browser.';
+    }
+    const dialog=document.createElement('dialog');
+    dialog.id='install-help';
+    dialog.setAttribute('aria-labelledby','install-title');
+    dialog.innerHTML='<form method="dialog"><img width="46" height="46" src="/pin192.png" alt=""><strong>What’s On NZ</strong><button aria-label="Close instructions">×</button></form>'+
+      '<h2 id="install-title">'+(apple||android?'Add to home screen':'Add to your computer')+'</h2>'+
+      '<p>Open your local guide and saved outings in one tap.</p><ol>'+
+      steps.map(s=>'<li><span>'+s+'</span></li>').join('')+'</ol>'+
+      (note?'<p class="note">'+note+'</p>':'');
+    document.body.append(dialog);
+    dialog.onclose=()=>{dialog.remove();document.querySelector('#menuToggle')?.focus({preventScroll:true})};
+    dialog.onclick=e=>{
+      const r=dialog.getBoundingClientRect();
+      if(e.target===dialog && (e.clientY<r.top||e.clientY>r.bottom||e.clientX<r.left||e.clientX>r.right)) dialog.close();
+    };
+    dialog.showModal();
+  }
 })();

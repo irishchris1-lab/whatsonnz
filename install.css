@@ -1,0 +1,49 @@
+#install-offer, #install-help {
+  box-sizing:border-box; color:var(--ink); background:var(--paper); border:1px solid var(--line);
+  font:normal 15px/1.45 system-ui,sans-serif; box-shadow:0 10px 36px #001e2833;
+}
+#install-offer {
+  position:fixed; z-index:12; bottom:calc(env(safe-area-inset-bottom,0px) + 12px);
+  left:50%; transform:translateX(-50%); width:min(450px,94vw); padding:10px 5px 10px 12px;
+  border-radius:20px; display:flex; align-items:center; gap:6px;
+}
+body:has(nav[aria-label="App"]) #install-offer {bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+body:has(dialog[open]) #install-offer {display:none}
+#install-offer img,#install-help img {width:46px;height:46px;border-radius:13px;flex:none}
+#install-offer div {flex:1;line-height:1.25}
+#install-offer small {color:var(--muted);font-size:13px;display:block;margin-top:3px}
+#install-offer button,#install-help button,body button[data-install]:not(.row) {
+  font:600 15px/1.2 system-ui; border:0; background:var(--ink);color:var(--paper);cursor:pointer;
+  min-height:44px; padding:0 16px; border-radius:24px; margin:0;
+}
+#install-offer button.close-offer,#install-help button {
+  width:44px;padding:0;background:transparent;color:var(--ink);font-size:24px;font-weight:400;
+}
+#install-help button {background:var(--panel)}
+#install-help button:hover,#install-offer button.close-offer:hover {background:var(--line)}
+#install-help {
+  width:min(440px,100%);max-width:100%;max-height:90dvh;overflow:auto;overscroll-behavior:contain;
+  padding:22px;margin:auto;border-radius:25px;text-align:left;
+}
+#install-help::backdrop {background:rgba(5,25,28,.58)}
+body:has(#install-help[open]) {overflow:hidden}
+#install-help form {display:flex;align-items:center;gap:12px;margin:0;padding:0}
+#install-help strong {color:var(--ink);font:600 16px system-ui;flex:1}
+#install-help h2 {font:normal clamp(27px,7.7vw,34px)/1.1 Georgia,serif;letter-spacing:-.045em;margin:22px 0 8px;color:inherit}
+#install-help p {font:inherit;color:var(--muted);margin:0 0 18px}
+#install-help ol {list-style:none;margin:0;padding:4px 16px;background:var(--panel);border-radius:16px;counter-reset:steps}
+#install-help li {display:flex;gap:12px;align-items:center;padding:13px 0;font:inherit;counter-increment:steps}
+#install-help li + li {border-top:1px solid var(--line)}
+#install-help li:before {content:counter(steps);display:grid;place-items:center;background:var(--paper);color:var(--accent);font-weight:bold;border-radius:50%;width:30px;height:30px;flex:none}
+#install-help p.note {font-size:13px;margin:14px 2px 0}
+#platformMenu .row[data-install] {justify-content:flex-start;gap:12px}
+#platformMenu .row[data-install]:before {content:"";width:34px;height:34px;border-radius:10px;background:url(/pin192.png) center/cover}
+#platformMenu .row[data-install] span {margin-left:auto}
+body button[data-install][hidden],html.won-installed [data-install] {display:none!important}
+@media(max-width:540px) {
+  #install-help {margin:auto 0 0;border-radius:24px 24px 0 0;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px))}
+}
+@media(max-width:370px) {
+  #install-offer small {display:none}
+  #install-offer button[data-install] {padding:0 11px}
+}
