@@ -1,0 +1,70 @@
+# Install as .github/workflows/pages.yml in each city Pages repository.
+name: City guide
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '38 16 * * *'
+permissions:
+  contents: read
+concurrency:
+  group: city-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/configure-pages@v5
+        id: pages
+      - name: Require a configured city hostname
+        env:
+          DOMAIN: ${{ steps.pages.outputs.host }}
+        run: |
+          case "$DOMAIN" in
+            auckland.whatsonnz.co.nz|christchurch.whatsonnz.co.nz|tauranga.whatsonnz.co.nz) ;;
+            *) exit 1 ;;
+          esac
+          echo "CITY=${DOMAIN%%.*}" >> "$GITHUB_ENV"
+      - uses: actions/checkout@v4
+        with:
+          repository: irishchris1-lab/whatsonnz
+          ref: main
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: irishchris1-lab/Wellington-events
+          ref: main
+          path: guides
+          sparse-checkout: |
+            editions
+            templates
+            css
+            js
+            scripts
+            admin
+          persist-credentials: false
+      - run: |
+          python3 build.py guides
+          python3 appbuild.py guides staging
+          node check.mjs staging
+          python3 cityhost.py staging "$CITY" public
+          node --check public/js/edition.js
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
