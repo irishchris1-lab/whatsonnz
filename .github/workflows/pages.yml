@@ -34,7 +34,10 @@ jobs:
           repository: irishchris1-lab/Wellington-events
           ref: main
           path: guides
-          sparse-checkout: editions
+          sparse-checkout: |
+            editions
+            templates
+            css
           persist-credentials: false
       - run: |
           python3 build.py guides
