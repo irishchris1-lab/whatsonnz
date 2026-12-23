@@ -4,9 +4,9 @@ from pathlib import Path
 from build import HERE
 
 PICKS = {
-    'auckland': ['motat-summer-holiday-2026','punanga-pohewa-waka-dreams-2026'],
-    'christchurch': ['air-force-museum-summer-trail-2026','still-life-studio-2026'],
-    'tauranga': ['tauranga-summer-carnival-2026','surfbreaker-triathlon-2026']
+    'auckland': ['motat-summer-holiday-2026','rodney-play-passport-2026','auckland-smash-northern-brave-2026'],
+    'christchurch': ['air-force-museum-summer-trail-2026','still-life-studio-2026','riccarton-market-summer-2026'],
+    'tauranga': ['tauranga-summer-carnival-2026','surfbreaker-triathlon-2026','papamoa-community-market-summer-2026']
 }
 
 def publish(root,out,cities):
