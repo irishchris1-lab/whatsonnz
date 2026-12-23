@@ -38,11 +38,11 @@ jobs:
             editions
             templates
             css
+            js
           persist-credentials: false
       - run: |
           python3 build.py guides
-          mkdir public
-          cp index.html public/
+          python3 appbuild.py guides public
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
