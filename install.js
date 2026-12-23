@@ -1,5 +1,16 @@
 (()=>{
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js').catch(console.warn);
+  if (location.pathname.startsWith('/app/') && new URLSearchParams(location.search).get('install') === '1') {
+    history.replaceState(null,'',location.pathname+location.hash);
+    if (!matchMedia('(display-mode: standalone)').matches && !navigator.standalone) {
+      const link=document.createElement('button');
+      link.dataset.install='';
+      link.textContent='Install web app';
+      link.className='action';
+      document.querySelector('header').after(link);
+      link.addEventListener('click',()=>link.hidden=true);
+    }
+  }
   const chooser=document.querySelector('#choose');
   if(chooser){
     let last;

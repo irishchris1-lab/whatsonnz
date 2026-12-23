@@ -10,6 +10,11 @@ window.addEventListener('load',()=>{
   const click=label=>Array.from(drawer.querySelectorAll('.row')).find(el=>el.firstChild.textContent===label).click();
   btn.click();
   if(!drawer.open || !btn.getClientRects().length) return;
+  click('Install web app');
+  const help=q('dialog[open] form[method="dialog"] button');
+  if(!help || drawer.open) return;
+  help.click();
+  btn.click();
   click('Contact us');
   if(!drawer.querySelector('a[href^="mailto:"]')) return;
   drawer.querySelector('.back').click();
