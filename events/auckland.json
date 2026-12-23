@@ -180,7 +180,12 @@
       "2027-01-15",
       "2027-01-16",
       "2027-01-17"
-    ]
+    ],
+    "img": "https://static.wixstatic.com/media/5dd3b9_d3e6daaba8804f65b227f63fb2f8570e~mv2.jpg",
+    "imgAlt": "Riders on a carnival attraction at a previous Funfest",
+    "imgCredit": "Promotional photo: Funfest Auckland (organiser)",
+    "imgSource": "https://www.funfest.co.nz/",
+    "imgFit": "contain"
   },
   {
     "edition": "auckland",
@@ -292,7 +297,12 @@
     "indoor": false,
     "startTime": "10:00",
     "endTime": "19:00",
-    "priceTier": "Free"
+    "priceTier": "Free",
+    "img": "https://www.ilovetakapuna.co.nz/wp-content/uploads/Screenshot-2026-11-25-123147-1024x656.png",
+    "imgAlt": "Official Takapuna Beach Summer Days Festival artwork",
+    "imgCredit": "Event poster: Takapuna Beach Business Association",
+    "imgSource": "https://www.ilovetakapuna.co.nz/event/takapuna-beach-summer-days-festival-2027/",
+    "imgFit": "contain"
   },
   {
     "edition": "auckland",
@@ -434,7 +444,12 @@
       "2027-02-01"
     ],
     "scheduleType": "ongoing",
-    "endDate": "2027-02-01"
+    "endDate": "2027-02-01",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Trams_At_Motat_%2823489494361%29.jpg/960px-Trams_At_Motat_%2823489494361%29.jpg",
+    "imgAlt": "Vintage trams at MOTAT (illustrative photo, not the holiday activity)",
+    "imgCredit": "Illustrative photo: GPS 56 / Glen Satherley, Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/), resized",
+    "imgSource": "https://commons.wikimedia.org/wiki/File:Trams_At_Motat_(23489494361).jpg",
+    "imgFit": "contain"
   },
   {
     "edition": "auckland",
