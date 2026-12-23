@@ -351,7 +351,12 @@
       "2027-04-08"
     ],
     "scheduleType": "ongoing",
-    "endDate": "2027-04-08"
+    "endDate": "2027-04-08",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Air_Force_Museum_of_New_Zealand_%288107650315%29.jpg/960px-Air_Force_Museum_of_New_Zealand_%288107650315%29.jpg",
+    "imgAlt": "Historic aircraft displayed inside the Air Force Museum (illustrative photo)",
+    "imgCredit": "Illustrative photo: Bernard Spragg. NZ, Wikimedia Commons, CC0 1.0",
+    "imgSource": "https://commons.wikimedia.org/wiki/File:Air_Force_Museum_of_New_Zealand_(8107650315).jpg",
+    "imgFit": "contain"
   },
   {
     "edition": "christchurch",
@@ -469,7 +474,12 @@
         "startTime": "09:00",
         "endTime": "16:00"
       }
-    ]
+    ],
+    "img": "https://cdn.prod.website-files.com/68f81475502ae725b6832da5/6a6c0f528f52cf0cedefa1ac_IMG_2747.jpg",
+    "imgAlt": "Children attempting a large purple and pink inflatable obstacle at a previous Ninja Run",
+    "imgCredit": "Promotional photo: The Ninja Run (organiser)",
+    "imgSource": "https://www.theninjarun.co.nz/events/the-ninja-run-christchurch",
+    "imgFit": "contain"
   },
   {
     "edition": "christchurch",
