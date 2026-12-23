@@ -63,7 +63,8 @@ def publish(root,out,cities):
         for event in records:
             assert event['edition']==key and event['region'] in city['areas']
             if event['publicId'] in PICKS[key]:
-                event.update(pick=True,pickWeek='2026-12-21',img=base+('guide.svg' if event['publicId']==PICKS[key][0] else 'outing.svg'),imgAlt=city['name']+' outing illustration')
+                # Preserve credited event artwork. No generic illustrations on event cards.
+                event.update(pick=True,pickWeek='2026-12-21')
         shutil.copy(HERE/'artwork'/(key+'.svg'), dest/'guide.svg')
         (dest/'js/events-data.js').write_text('const STATIC_EVENTS = '+json.dumps(records,ensure_ascii=False)+';\n')
     (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+host+'/sitemap.xml\n')
