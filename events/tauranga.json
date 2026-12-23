@@ -71,7 +71,12 @@
       "2027-01-04",
       "2027-01-05",
       "2027-01-06"
-    ]
+    ],
+    "img": "https://mahonsamusements.co.nz/wp-content/uploads/elementor/thumbs/Evening-Carousel-rcow0xzhu5dy0li2mqanmdigz7p93wps0i6xforurs.jpg",
+    "imgAlt": "Illuminated fairground carousel at night",
+    "imgCredit": "Promotional photo: Mahons Amusements (organiser)",
+    "imgSource": "https://mahonsamusements.co.nz/tauranga-summer-carnival-2026/",
+    "imgFit": "contain"
   },
   {
     "edition": "tauranga",
@@ -106,7 +111,12 @@
     "url": "https://triathlontauranga.org.nz/events/surfbreaker/",
     "description": "Watch competitors swim in the surf, cycle and run, including the elite racing. Event entry only if competing; check course and race timings.",
     "family": "Family",
-    "pick": false
+    "pick": false,
+    "img": "https://triathlontauranga.org.nz/wp-content/uploads/2018/07/EVES_Surfbreaker_logo-NEW-1024x272.jpg",
+    "imgAlt": "Official EVES Surfbreaker Triathlon event banner",
+    "imgCredit": "Event banner: Triathlon Tauranga (organiser)",
+    "imgSource": "https://triathlontauranga.org.nz/events/surfbreaker/",
+    "imgFit": "contain"
   },
   {
     "edition": "tauranga",
