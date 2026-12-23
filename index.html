@@ -242,45 +242,142 @@ footer {margin-top:24px}
 .edition-links a[aria-current] {color:var(--accent); font-weight:700}
 
 .directory .switch svg {display:block}
-.directory .section-nav a,.directory .guides a {display:inline-flex;align-items:center;min-height:44px}
-.directory .section-nav a {font-size:.9rem;text-decoration:none;color:var(--ink)}
-.directory .section-nav a:hover,.directory .section-nav a:first-child {color:var(--accent)}
-.region {margin-bottom:32px}
-.region-title {display:flex;align-items:center;justify-content:space-between;gap:12px;color:inherit;text-decoration:none;padding:24px clamp(16px,3vw,36px);border:1px solid var(--line);background:var(--panel)}
-.region-title h2 {margin:4px 0 0;font:400 clamp(2.15rem,5vw,4rem)/1.1 var(--serif);letter-spacing:-.055em}
-.region-title small {color:var(--accent);font-size:.9rem}
-.region-title:hover h2,.area-links a:hover {color:var(--accent)}
-.region-title .primary {display:inline-flex;align-items:center;gap:14px}
-.region-title:hover .primary {background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.region .guides {margin:4px 0 20px;width:100%}
-.region h3 {font:400 clamp(1.6rem,3vw,2.15rem)/1.2 var(--serif);letter-spacing:-.035em;margin-bottom:10px}
+.directory .switch button {height:40px}
+.directory .masthead h1 {margin-top:clamp(14px,2vw,24px)}
+.directory .masthead p {margin-bottom:0}
+.directory .masthead em {font-style:normal;color:var(--accent)}
+.directory main.event-home {padding-top:clamp(18px,2vw,26px)}
+.region {margin-bottom:28px}
+.feature {background:var(--panel)}
+.city {display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);align-items:center;position:relative;text-decoration:none;color:inherit}
+.city svg {display:block;width:100%;height:auto;align-self:center}
+.copy {padding:clamp(18px,3vw,44px)}
+.kicker {font-size:.9rem;color:var(--accent);font-weight:550}
+.city h2,.soon h2,.soon h3,summary {font:400 clamp(2.4rem,5.5vw,5rem)/1.1 var(--serif);letter-spacing:-.055em}
+.city h2 {margin:6px 0 clamp(18px,2.4vw,34px)}
+.go {display:inline-flex;align-items:center;gap:20px;font-size:1rem;font-weight:550;min-height:48px;padding:8px 20px;background:var(--accent);color:var(--paper)}
+.go span {font-size:1.35rem}
+.city:hover .go,.city:focus-visible .go {background:var(--ink)}
+.directory .guides {margin:0;width:auto;display:flex;flex-wrap:wrap;padding:5px clamp(16px,3vw,44px);gap:0 clamp(16px,3vw,38px);border-top:1px solid var(--line)}
+.directory .guides a {display:inline-flex;align-items:center;min-height:44px;padding:0;color:var(--ink);font-weight:500;text-decoration-color:var(--accent);text-underline-offset:5px}
+.directory .guides a:hover,summary:hover,.area-links a:hover {color:var(--accent)}
+details {border-bottom:1px solid var(--line)}
+summary {cursor:pointer;list-style:none;padding:16px 0;font-size:1.42rem;letter-spacing:-.025em;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker {display:none}
+summary:after {content:'+';font:1.5rem system-ui;color:var(--accent)}
+details[open] summary:after {content:'−'}
 .area-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
-.area-links a {display:flex;align-items:center;justify-content:space-between;min-height:56px;text-decoration:none;color:inherit;border-bottom:1px solid var(--line)}
-.area-links a:first-child,.area-links a:nth-child(2) {border-top:1px solid var(--line)}
+.area-links a {display:flex;align-items:center;justify-content:space-between;min-height:54px;text-decoration:none;color:inherit;border-top:1px solid var(--line)}
 .area-links span:last-child {color:var(--accent)}
-@media(max-width:700px){
+.soon h2 {font-size:clamp(1.95rem,3.4vw,2.9rem);margin-bottom:16px}
+.soon ul {display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px);list-style:none}
+.soon svg {width:100%;display:block}
+.soon h3 {font-size:clamp(1.5rem,2.6vw,2rem);margin:9px 0;letter-spacing:-.035em}
+[data-theme=night] main svg {filter:brightness(.82) saturate(.88)}
+@media(max-width:740px){
+ .city {display:flex;flex-direction:column-reverse;align-items:stretch}
+ .city svg {width:100%}
+ .copy {display:grid;align-items:center;grid-template-columns:auto 1fr;gap:4px 10px;padding:16px}
+ .kicker {grid-column:1/-1;font-size:.84rem}
+ .city h2 {margin:0;font-size:clamp(1.9rem,8vw,3rem)}
+ .go {font-size:.88rem;gap:6px;justify-self:end;min-height:44px;padding:8px 12px}
+ .go span {font-size:1.05rem}
+ .directory .guides {gap:0 18px}
+ .directory .guides a {font-size:.88rem}
  .area-links {grid-template-columns:1fr}
- .area-links a:nth-child(2) {border-top:0}
- .region-title {align-items:flex-start;flex-direction:column;gap:16px;padding:20px}
- .region .guides {gap:0 17px;margin-bottom:14px}
- .directory .section-nav {gap:0 16px}
- .area-links a {min-height:51px}
+ .soon ul {grid-template-columns:1fr;gap:0}
+ .soon li {display:flex;gap:16px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+ .soon svg {width:42%;max-width:210px}
+ .soon h2 {margin-bottom:12px}
+ .region {margin-bottom:22px}
+}
+@media(max-width:410px){
+ .copy {display:block}
+ .city h2 {margin:4px 0 12px}
+ .go {display:flex;justify-content:space-between;width:100%}
 }
 </style>
 </head>
 <body id="top" class="directory">
 <header class="masthead">
 <div class="masthead-top"><span>Aotearoa / New Zealand</span><div class="switch" role="group" aria-label="Colour theme"><button data-mode="day" aria-label="Day mode"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><button data-mode="night" aria-label="Night mode"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14A8.8 8.8 0 0 1 10 3.5 8.8 8.8 0 1 0 20.5 14Z"/></svg></button></div></div>
-<h1>What’s On NZ</h1>
-<p>Find a family day out in your part of New Zealand.</p>
-<nav class="section-nav" aria-label="Regional guides"><a href="https://whatsonwellington.co.nz/">Wellington events</a></nav>
+<h1>What’s On <em>NZ</em></h1>
+<p>Find your next family day out.</p>
+
 </header>
 <main class="event-home">
 <article class="region">
-        <a class="region-title" href="https://whatsonwellington.co.nz/"><div><small>Pōneke / Wellington</small><h2>Wellington</h2></div><span class="primary">View all events <span aria-hidden="true">→</span></span></a>
-        <nav class="guides" aria-label="Wellington guides"><a href="https://whatsonwellington.co.nz/this-weekend/">This weekend</a><a href="https://whatsonwellington.co.nz/free-events/">Free events</a><a href="https://whatsonwellington.co.nz/rainy-day-activities/">Rainy days</a><a href="https://whatsonwellington.co.nz/school-holidays/">School holidays</a><a href="https://whatsonwellington.co.nz/under-fives/">Under fives</a></nav>
-        <h3>Browse by area</h3>
-        <nav class="area-links" aria-label="Areas in Wellington"><a href="https://whatsonwellington.co.nz/?r=wellington"><span class="row-title">Wellington City</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=lower-hutt"><span class="row-title">Lower Hutt</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=upper-hutt"><span class="row-title">Upper Hutt</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=kapiti"><span class="row-title">Kāpiti Coast</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=porirua"><span class="row-title">Porirua</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=wairarapa"><span class="row-title">Wairarapa</span><span aria-hidden="true">→</span></a></nav></article>
+        <div class="feature">
+          <a class="city" href="https://whatsonwellington.co.nz/">
+            <div class="copy"><span class="kicker">Pōneke · Regional guide</span>
+            <h2>Wellington</h2><span class="go">Explore events <span aria-hidden="true">→</span></span></div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" aria-hidden="true" focusable="false">
+<path fill="#ffcd93" d="M0 0h600v320H0z"/>
+<circle fill="#fff4cb" cx="440" cy="89" r="60"/>
+<path fill="#f6a575" d="M0 98L50 70l65 5 57 20 52-15 94 37 80-5 73 9 58-14 71-24v110H0Z"/>
+<path fill="#907887" d="M0 118L67 90l86 48 49-10 52 18 96-28 60 16 94-16 96-18v92H0Z"/>
+<path fill="#49627a" d="M600 109l-64 21-65 7-52 15-89 5-13 22h283Z"/>
+<path fill="#58bcb9" d="M0 161h600v159H0Z"/>
+<path fill="#127789" d="M600 184l-101 6 42 3-51 7 110 4v116H0V177l277 22 94 20 132 6-66-8 131-7 32 4Z"/>
+<g fill="#fff2c3"><path d="M480 152v47h-28zM484 161l16 36h-16zM547 167v22h-13zM550 174l8 15h-8zM368 191v34h-20zM371 199l10 25h-10z"/><path stroke="#fff2c3" stroke-width="2" d="M407 168h62m-84 7h56m58-1h21m-120 9h26m-36 15h42m-25 9h80m-38 6h22m-94 24h55m-41 6h18m108-27h64"/></g>
+<path fill="#253e52" d="M449 201h55l-7 5h-41zm82-10h29l-5 3h-19zm-187 36h41l-6 4h-29z"/>
+<path fill="#305765" d="M0 110l70 2 45 24 72 5 77 32 50 5 19 6-66 10H0z"/>
+<path fill="#fff0ca" d="M183 205v-48h15v-17h18v32h9v-19h24v47h7v-27h18v28h19v-39h13v55h-93z"/>
+<path fill="#344459" d="M188 205v-26h19v-43h22v69h7v-17h16v14h11v-41h18v47h16v-20h20v23l45 4-13 8h-89z"/>
+<path stroke="#f7d898" stroke-width="4" stroke-dasharray="3 4" d="M213 143v43m9-43v43m47-20v36m7-36v36m36-8v15"/>
+<path fill="#154e4e" d="M0 111q57 2 116 56t73 47l100-4 55 13 48 33 61 1 60-29 87-6v98H0z"/>
+<path fill="#39836b" d="M0 150q60-6 128 55l139 31 95 48 149-10 89-53v99H0Z"/>
+<path fill="#122f35" d="M0 201l140 18 123 40 87 61H0zM385 320q14-33 46-21-1-30 31-24 16-38 53-23 12-47 51-29 7-27 34-28v125z"/>
+<g fill="none" stroke="#24333a" stroke-width="3" stroke-linecap="round"><path d="M300 61q13-2 19 9 6-15 18-15m-4 29q9-2 13 6 3-8 11-10M509 55q13 0 17 8 5-10 14-11"/></g>
+<g fill="none" stroke="#f4c48e"><path stroke-width="16" d="M-10 226l311 100"/><path stroke="#233540" stroke-width="7" d="M-10 226l311 100"/><path stroke-width="9" d="M-12 255l199 65"/></g>
+<path fill="#162430" d="M56 194l161 48-9 43-154-49z"/>
+<g fill="#263743" stroke="#111f2a" stroke-width="4"><circle cx="81" cy="236" r="12"/><circle cx="183" cy="269" r="12"/></g>
+<path fill="#242f37" d="M54 190l156 40 50 4-3 23-47 11-155-51z"/>
+<path fill="#bf3426" d="M45 65l161 46v141L45 200Z"/>
+<path fill="#f25635" d="M206 111l70-10v141l-70 10Z"/>
+<path fill="#761f20" d="M39 59l73-9 170 43-77 15z"/>
+<path fill="#fff2cd" d="M39 59l166 49 77-15v12l-77 15L39 71zM45 152l161 48 70-12v8l-70 12-161-48z"/>
+<g fill="#213e48" stroke="#ffe6bb" stroke-width="3"><path d="M56 88l25 7v55l-25-7zm36 11l25 7v55l-25-7zm36 11l25 7v55l-25-7zm36 11l29 8v55l-29-8zM217 130l19-4v54l-19 3zM245 125l21-4v53l-21 4z"/></g>
+<path fill="#87cacc" d="M59 92l19 6v10l-19 15zm36 11l19 6v12l-19 13zm36 11l19 6v12l-19 12zm36 11l23 6v10l-23 14zm53 8l13-3v15l-13 14zm28-5l15-3v15l-15 15z"/>
+<path stroke="#972721" stroke-width="3" d="M54 176l141 44m-141-34l141 44"/>
+<circle fill="#fff1cd" stroke="#9b2925" stroke-width="4" cx="241" cy="222" r="10"/>
+<path fill="#0c3439" d="M0 320v-89q31-6 47 36 23-7 28 21 36-3 47 32z"/>
+</svg>
+
+          </a>
+          <nav class="guides" aria-label="Wellington guides"><a href="https://whatsonwellington.co.nz/this-weekend/">This weekend</a><a href="https://whatsonwellington.co.nz/free-events/">Free events</a><a href="https://whatsonwellington.co.nz/rainy-day-activities/">Rainy days</a><a href="https://whatsonwellington.co.nz/school-holidays/">School holidays</a><a href="https://whatsonwellington.co.nz/under-fives/">Under fives</a></nav>
+        </div>
+        <details><summary>Browse Wellington by area</summary>
+        <nav class="area-links" aria-label="Areas in Wellington"><a href="https://whatsonwellington.co.nz/?r=wellington"><span class="row-title">Wellington City</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=lower-hutt"><span class="row-title">Lower Hutt</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=upper-hutt"><span class="row-title">Upper Hutt</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=kapiti"><span class="row-title">Kāpiti Coast</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=porirua"><span class="row-title">Porirua</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=wairarapa"><span class="row-title">Wairarapa</span><span aria-hidden="true">→</span></a></nav></details>
+        </article>
+<section class="soon"><h2>Coming soon</h2><ul><li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
+<path fill="#9cd6de" d="M0 0h360v130H0z"/><circle cx="245" cy="49" r="33" fill="#ffedb5"/>
+<path fill="#5c979a" d="M0 81l46-16 73 20 100-4 34-10 25-14 9-1 28 15 45 9v39H0z"/>
+<path fill="#16798b" d="M0 88h360v42H0z"/><path fill="#1b405b" d="M0 99V76h22V59h18v23h13V50h17v23h19V62h14v26h20V45h18v20h8V53h20v30h16V71h13v24l28 5v4H0z"/>
+<path fill="#243242" d="M89 96l5-50-6-8v-4h6l3-30h2l2 30h7v4l-6 8 4 50Z"/><path stroke="#ffb74f" stroke-width="3" d="M88 38h20M58 58v10m72-17v11m27 1v17"/>
+<path fill="#fff7d6" d="M248 73v41h-26zm4 9l15 31h-15zm57-7v25h-15zm4 6l9 19h-9z"/><path fill="#e85c36" d="M219 116h52l-9 6h-36zm74-14h32l-6 5h-22z"/><path stroke="#99d4cf" stroke-width="2" d="M36 111h88m-21 7h96m75 3h77m-82-11h28"/>
+</svg>
+<h3>Auckland</h3></li><li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
+<path fill="#e6c8cc" d="M0 0h360v130H0z"/><circle cx="253" cy="44" r="32" fill="#fff2ce"/>
+<path fill="#8e849e" d="M0 64l59-18 17 6 30-19 20 13 42-30 39 32 15-12 46 24 24-8 68 17v30H0Z"/><path fill="#fff8e3" d="M139 37l29-21 31 26-21-10-8 5-8-9-7 8-5-3zm-50 7l17-11 13 9-11-3-6 5-3-3z"/>
+<path fill="#526f62" d="M0 77l27-25 62 13 38-9 62 20 49-24 53 3 69-23v87H0Z"/>
+<path fill="#193e3e" d="M0 110V16q27-19 46 1t9 31q21 8 10 24t-31 2l-3 39zm360 10h-33l-6-52q-38 6-32-18-24-36 17-36 23-33 54 0z"/>
+<path fill="#de9e62" d="M0 104h360v26H0z"/><path stroke="#554855" stroke-width="3" d="M0 119h360M0 125h360M0 6l360 21M166 17l34 29"/>
+<path fill="#282f36" d="M102 103h147v12H102z"/><circle fill="#262f36" cx="125" cy="114" r="8"/><circle fill="#262f36" cx="222" cy="114" r="8"/>
+<path fill="#ac3029" d="M91 49h169v59H91z"/><path fill="#ffe5ad" d="M91 49h169v36H91zM85 43h180v8H85z"/><path fill="#503839" d="M80 45q0-10 13-10h160q13 0 17 10z"/>
+<path fill="#234657" d="M98 55h14v24H98zm20 0h17v24h-17zm22 0h17v24h-17zm22 0h17v24h-17zm22 0h17v24h-17zm22 0h17v24h-17zm22 0h23v24h-23z"/>
+<path stroke="#fbb977" stroke-width="3" d="M98 92h122m-122 8h122"/><circle fill="#fff2d4" cx="240" cy="95" r="6"/>
+</svg>
+<h3>Christchurch</h3></li><li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
+<path fill="#ffbe83" d="M0 0h360v130H0z"/><circle cx="103" cy="49" r="33" fill="#fff0b5"/>
+<path fill="#ea8362" d="M0 72l65-13 40 10 80-8 175 19v20H0z"/>
+<path fill="#306352" d="M71 84q53-9 79-37l16-14 16-3 11-12 22 1 14 11 16 2 18 23 13 4 19 14 35 10z"/>
+<path fill="#549362" d="M86 82l64-35 16-14 16-3 11-12 22 1-29 18-14 24-44 20zm95-5l64-45-32 37z"/>
+<path fill="#068e93" d="M0 80h360v50H0z"/><path fill="#69cdc0" d="M0 88h231l-90 8 111 8 108-3v29H0z"/>
+<path fill="#ffe3a1" d="M0 110q62 14 148 0t212 5v15H0z"/><path fill="none" stroke="#fffae3" stroke-width="3" d="M0 106q51 14 144 0t216 5M32 88h72m44 4h53m-120 7h23m190-7h48"/>
+<path fill="#154f49" d="M0 130V73l16 43 9-27 1 28 29-28-11 24 39-12-29 22 44 7zm302 0l-17-18 25 8 14-27 1 25 35-29v41z"/>
+</svg>
+<h3>Tauranga</h3></li></ul></section>
 </main>
 <footer><div class="footer-brand">What’s On NZ</div><span>No ads or sponsorships.</span><a href="#top">Back to top ↑</a></footer>
 <script>

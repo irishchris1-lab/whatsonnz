@@ -12,41 +12,72 @@
 *,*::before,*::after {box-sizing:border-box;margin:0;padding:0}
 @@GUIDE_CSS@@
 .directory .switch svg {display:block}
-.directory .section-nav a,.directory .guides a {display:inline-flex;align-items:center;min-height:44px}
-.directory .section-nav a {font-size:.9rem;text-decoration:none;color:var(--ink)}
-.directory .section-nav a:hover,.directory .section-nav a:first-child {color:var(--accent)}
-.region {margin-bottom:32px}
-.region-title {display:flex;align-items:center;justify-content:space-between;gap:12px;color:inherit;text-decoration:none;padding:24px clamp(16px,3vw,36px);border:1px solid var(--line);background:var(--panel)}
-.region-title h2 {margin:4px 0 0;font:400 clamp(2.15rem,5vw,4rem)/1.1 var(--serif);letter-spacing:-.055em}
-.region-title small {color:var(--accent);font-size:.9rem}
-.region-title:hover h2,.area-links a:hover {color:var(--accent)}
-.region-title .primary {display:inline-flex;align-items:center;gap:14px}
-.region-title:hover .primary {background:var(--accent);border-color:var(--accent);color:var(--paper)}
-.region .guides {margin:4px 0 20px;width:100%}
-.region h3 {font:400 clamp(1.6rem,3vw,2.15rem)/1.2 var(--serif);letter-spacing:-.035em;margin-bottom:10px}
+.directory .switch button {height:40px}
+.directory .masthead h1 {margin-top:clamp(14px,2vw,24px)}
+.directory .masthead p {margin-bottom:0}
+.directory .masthead em {font-style:normal;color:var(--accent)}
+.directory main.event-home {padding-top:clamp(18px,2vw,26px)}
+.region {margin-bottom:28px}
+.feature {background:var(--panel)}
+.city {display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);align-items:center;position:relative;text-decoration:none;color:inherit}
+.city svg {display:block;width:100%;height:auto;align-self:center}
+.copy {padding:clamp(18px,3vw,44px)}
+.kicker {font-size:.9rem;color:var(--accent);font-weight:550}
+.city h2,.soon h2,.soon h3,summary {font:400 clamp(2.4rem,5.5vw,5rem)/1.1 var(--serif);letter-spacing:-.055em}
+.city h2 {margin:6px 0 clamp(18px,2.4vw,34px)}
+.go {display:inline-flex;align-items:center;gap:20px;font-size:1rem;font-weight:550;min-height:48px;padding:8px 20px;background:var(--accent);color:var(--paper)}
+.go span {font-size:1.35rem}
+.city:hover .go,.city:focus-visible .go {background:var(--ink)}
+.directory .guides {margin:0;width:auto;display:flex;flex-wrap:wrap;padding:5px clamp(16px,3vw,44px);gap:0 clamp(16px,3vw,38px);border-top:1px solid var(--line)}
+.directory .guides a {display:inline-flex;align-items:center;min-height:44px;padding:0;color:var(--ink);font-weight:500;text-decoration-color:var(--accent);text-underline-offset:5px}
+.directory .guides a:hover,summary:hover,.area-links a:hover {color:var(--accent)}
+details {border-bottom:1px solid var(--line)}
+summary {cursor:pointer;list-style:none;padding:16px 0;font-size:1.42rem;letter-spacing:-.025em;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker {display:none}
+summary:after {content:'+';font:1.5rem system-ui;color:var(--accent)}
+details[open] summary:after {content:'−'}
 .area-links {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
-.area-links a {display:flex;align-items:center;justify-content:space-between;min-height:56px;text-decoration:none;color:inherit;border-bottom:1px solid var(--line)}
-.area-links a:first-child,.area-links a:nth-child(2) {border-top:1px solid var(--line)}
+.area-links a {display:flex;align-items:center;justify-content:space-between;min-height:54px;text-decoration:none;color:inherit;border-top:1px solid var(--line)}
 .area-links span:last-child {color:var(--accent)}
-@media(max-width:700px){
+.soon h2 {font-size:clamp(1.95rem,3.4vw,2.9rem);margin-bottom:16px}
+.soon ul {display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px);list-style:none}
+.soon svg {width:100%;display:block}
+.soon h3 {font-size:clamp(1.5rem,2.6vw,2rem);margin:9px 0;letter-spacing:-.035em}
+[data-theme=night] main svg {filter:brightness(.82) saturate(.88)}
+@media(max-width:740px){
+ .city {display:flex;flex-direction:column-reverse;align-items:stretch}
+ .city svg {width:100%}
+ .copy {display:grid;align-items:center;grid-template-columns:auto 1fr;gap:4px 10px;padding:16px}
+ .kicker {grid-column:1/-1;font-size:.84rem}
+ .city h2 {margin:0;font-size:clamp(1.9rem,8vw,3rem)}
+ .go {font-size:.88rem;gap:6px;justify-self:end;min-height:44px;padding:8px 12px}
+ .go span {font-size:1.05rem}
+ .directory .guides {gap:0 18px}
+ .directory .guides a {font-size:.88rem}
  .area-links {grid-template-columns:1fr}
- .area-links a:nth-child(2) {border-top:0}
- .region-title {align-items:flex-start;flex-direction:column;gap:16px;padding:20px}
- .region .guides {gap:0 17px;margin-bottom:14px}
- .directory .section-nav {gap:0 16px}
- .area-links a {min-height:51px}
+ .soon ul {grid-template-columns:1fr;gap:0}
+ .soon li {display:flex;gap:16px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
+ .soon svg {width:42%;max-width:210px}
+ .soon h2 {margin-bottom:12px}
+ .region {margin-bottom:22px}
+}
+@media(max-width:410px){
+ .copy {display:block}
+ .city h2 {margin:4px 0 12px}
+ .go {display:flex;justify-content:space-between;width:100%}
 }
 </style>
 </head>
 <body id="top" class="directory">
 <header class="masthead">
 @@MASTHEAD_TOP@@
-<h1>What’s On NZ</h1>
-<p>Find a family day out in your part of New Zealand.</p>
-<nav class="section-nav" aria-label="Regional guides">@@NAV@@</nav>
+<h1>What’s On <em>NZ</em></h1>
+<p>Find your next family day out.</p>
+
 </header>
 <main class="event-home">
 @@CITIES@@
+@@SOON@@
 </main>
 <footer><div class="footer-brand">What’s On NZ</div><span>No ads or sponsorships.</span><a href="#top">Back to top ↑</a></footer>
 <script>
