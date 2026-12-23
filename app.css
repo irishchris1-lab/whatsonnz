@@ -2,7 +2,7 @@
 [data-theme=night]{--paper:#20211f;--panel:#2b2c28;--ink:#f3eee2;--accent:#f2a28d;--line:#57594f;--muted:#c8c6bc;color-scheme:dark}
 *{box-sizing:border-box}
 body{background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif;max-width:790px;padding:env(safe-area-inset-top) 18px calc(110px + env(safe-area-inset-bottom));margin:auto}
-header,nav,#suggest,.tools{display:flex;align-items:center;justify-content:space-between}
+header,nav,.tools{display:flex;align-items:center;justify-content:space-between}
 header{padding:16px 0;border-bottom:2px solid}
 header a:first-child{font:normal 27px Georgia;letter-spacing:-1.5px;color:var(--ink)}
 a,button{color:var(--accent);text-decoration:none;font-weight:600}
@@ -10,9 +10,6 @@ button,select,.action{background:none;border:0;font:inherit;cursor:pointer;min-h
 button{padding:0 8px;font-size:15px;font-weight:600}
 .action,button[data-install]{display:inline-flex;align-items:center;background:var(--accent);color:var(--paper);padding:10px 15px;margin:4px 6px 4px 0}
 [hidden]{display:none!important}
-#suggest{padding:8px 0;border-bottom:1px solid var(--line)}
-#suggest button{background:none;color:var(--accent);padding:0;margin:0}
-#suggest button:last-child{font-size:24px;width:44px}
 b,small,#status{color:var(--accent)}
 h1,h2,h3{font:normal 1em Georgia;letter-spacing:-.045em;margin:0}
 h1{font-size:clamp(40px,8vw,62px);line-height:1.1;margin:22px 0 14px}

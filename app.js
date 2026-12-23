@@ -149,6 +149,7 @@ main.onclick=async event=>{
     const id=rows[d.save].id;
     if(saved.has(id))saved.delete(id);else saved.add(id);
     save('saved',[...saved]);b.setAttribute('aria-pressed',saved.has(id));
+    if(saved.has(id))window.dispatchEvent(new Event('outing-saved'));
     if(tab==='Saved')render();
   }
   if(d.calendar!==undefined)calendar(rows[d.calendar]);
