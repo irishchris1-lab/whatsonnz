@@ -878,5 +878,857 @@
       "2027-01-06",
       "2027-01-07"
     ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "great-museum-santa-search-2026",
+    "title": "Great Museum Santa Search",
+    "date": "2026-12-12",
+    "region": "central",
+    "venue": "Canterbury Museum Pop-Up, 66 Gloucester Street",
+    "category": "exhibitions",
+    "type": "culture",
+    "cost": "Free",
+    "url": "https://www.canterburymuseum.com/visit/whats-on/the-great-museum-santa-search-2026",
+    "description": "Hunt for hidden Santas around the museum. Prize entry for ages 15 and under. Closed Christmas Day.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "09:00",
+    "endTime": "17:30",
+    "priceTier": "Free",
+    "occurrences": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10"
+    ],
+    "scheduleType": "ongoing",
+    "endDate": "2027-01-10"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "lyttelton-farmers-market-2027",
+    "title": "Lyttelton Farmers Market",
+    "date": "2027-01-02",
+    "region": "lyttelton",
+    "venue": "London Street, Lyttelton",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free entry; food purchases extra",
+    "url": "https://www.projectlyttelton.org/project/market",
+    "description": "Market resumes with reduced stalls on 2 January, normal market returns 9 January. Normal hours 9 am-1 pm; check opening on reduced-market day.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "09:00",
+    "endTime": "13:00",
+    "priceTier": "Free",
+    "occurrences": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "critter-challenge-upper-riccarton-2027",
+    "title": "Critter Challenge Game - Upper Riccarton",
+    "date": "2027-01-06",
+    "region": "west",
+    "venue": "Upper Riccarton Library, 71 Main South Road",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; drop in",
+    "url": "https://christchurch.bibliocommons.com/v2/events?q=critter+challenge+game",
+    "description": "Make and play a catching game. Extra session 14 Jan 2-3:30 pm.",
+    "family": "Ages 5-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:30",
+    "endTime": "12:00",
+    "priceTier": "Free",
+    "occurrences": [
+      {
+        "date": "2027-01-06",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-14",
+        "startTime": "14:00",
+        "endTime": "15:30"
+      }
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "critter-challenge-linwood-2027",
+    "title": "Critter Challenge Game - Linwood",
+    "date": "2027-01-08",
+    "region": "east",
+    "venue": "Linwood Library, Christchurch",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; drop in",
+    "url": "https://christchurch.bibliocommons.com/v2/events?q=critter+challenge+game",
+    "description": "Make and play a catching game.",
+    "family": "Ages 5-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "critter-challenge-shirley-2027",
+    "title": "Critter Challenge Game - Shirley",
+    "date": "2027-01-08",
+    "region": "north",
+    "venue": "Shirley Library, Christchurch",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; drop in",
+    "url": "https://christchurch.bibliocommons.com/v2/events?q=critter+challenge+game",
+    "description": "Make and play a catching game.",
+    "family": "Ages 5-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "15:00",
+    "endTime": "16:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "manuka-dominoes-lyttelton-2027",
+    "title": "Mānuka Match-up Dominoes",
+    "date": "2027-01-11",
+    "region": "lyttelton",
+    "venue": "Lyttelton Library, 18 Canterbury Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; drop in",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6afbb58c04009d0033890a16",
+    "description": "Create your own dominoes at this self-led activity.",
+    "family": "Ages 5-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "18:00",
+    "priceTier": "Free",
+    "occurrences": [
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14"
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "dog-man-linwood-2027",
+    "title": "Power Up with Dog Man - Linwood",
+    "date": "2027-01-11",
+    "region": "east",
+    "venue": "Linwood Library, Christchurch",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; registration required",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6b03524345a85429746a33fc",
+    "description": "Create comics, try trivia and make a badge.",
+    "family": "Ages 7-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "14:30",
+    "endTime": "16:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "dog-man-new-brighton-2027",
+    "title": "Power Up with Dog Man - New Brighton",
+    "date": "2027-01-14",
+    "region": "east",
+    "venue": "New Brighton Library, Christchurch",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; registration required",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6b0354d00f200f185986c0d0",
+    "description": "Create comics, try trivia and make a badge.",
+    "family": "Ages 7-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:30",
+    "endTime": "12:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "design-library-bag-halswell-2027",
+    "title": "Design Your Own Library Bag",
+    "date": "2027-01-13",
+    "region": "south",
+    "venue": "Te Hāpua Halswell Centre, 341 Halswell Road",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "$11.14 incl booking fee; registration required",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6b0340740f200f185986bb31",
+    "description": "Bring or create a design for a printed tote bag.",
+    "family": "Ages 5-14",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "priceTier": "$"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "stories-in-the-park-redwood-2027",
+    "title": "Stories in the Park",
+    "date": "2027-01-16",
+    "region": "north",
+    "venue": "Redwood Park, behind Redwood Library, 339 Main North Road",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6afa169cbe8bbf00683b95be",
+    "description": "Stories, songs, crafts, games, a story walk and sausage sizzle. Check the library from 8:30 am for weather cancellation.",
+    "family": "Preschool and primary children",
+    "pick": false,
+    "indoor": false,
+    "startTime": "11:00",
+    "endTime": "13:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "cashmere-gobots-journey-2026",
+    "title": "Ōmōkihi GoBots Journey",
+    "date": "2026-12-01",
+    "region": "south",
+    "venue": "Ōmōkihi Cashmere Library, 66 Colombo Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6b0dea88bc2a230033522680",
+    "description": "Follow the augmented reality scavenger hunt using the free app or borrow a library device. Check listed holiday library hours.",
+    "family": "Ages 5-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "09:00",
+    "endTime": "19:00",
+    "priceTier": "Free",
+    "occurrences": [
+      {
+        "date": "2026-12-23",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2026-12-24",
+        "startTime": "09:00",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2026-12-27",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2026-12-29",
+        "startTime": "09:00",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2026-12-30",
+        "startTime": "09:00",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2026-12-31",
+        "startTime": "09:00",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2027-01-03",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2027-01-05",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-06",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-07",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-08",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-09",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2027-01-10",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2027-01-11",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-13",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-14",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-15",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-16",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2027-01-18",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-20",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-22",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-23",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2027-01-25",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-26",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-27",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-28",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-29",
+        "startTime": "09:00",
+        "endTime": "19:00"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "10:00",
+        "endTime": "16:00"
+      }
+    ],
+    "scheduleType": "ongoing",
+    "endDate": "2027-01-31"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "making-magic-picture-book-exhibit-2026",
+    "title": "Making Magic - Picture Book Illustration",
+    "date": "2026-12-12",
+    "region": "central",
+    "venue": "Tūranga, Level 2, 60 Cathedral Square",
+    "category": "exhibitions",
+    "type": "culture",
+    "cost": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6b01549cd164f314d93d3230",
+    "description": "Draw and discover artworks by New Zealand picture book illustrators. Holiday opening hours apply. Exhibition runs until 25 April; January opening dates confirmed here. Check the library for later dates.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": true,
+    "startTime": "09:00",
+    "endTime": "20:00",
+    "priceTier": "Free",
+    "occurrences": [
+      {
+        "date": "2026-12-23",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2026-12-24",
+        "startTime": "09:00",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2026-12-27",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2026-12-28",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2026-12-29",
+        "startTime": "09:00",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2026-12-30",
+        "startTime": "09:00",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2026-12-31",
+        "startTime": "09:00",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2027-01-03",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-04",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-05",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-06",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-07",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-08",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-09",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-10",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-11",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-13",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-14",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-15",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-16",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-18",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-20",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-22",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-23",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-25",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-26",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-27",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-28",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-29",
+        "startTime": "09:00",
+        "endTime": "20:00"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "10:00",
+        "endTime": "17:00"
+      }
+    ],
+    "scheduleType": "ongoing",
+    "endDate": "2027-04-25"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "keep-cool-avebury-house-2027",
+    "title": "Keep Cool Out in Your Community - Avebury House",
+    "date": "2027-01-08",
+    "region": "east",
+    "venue": "Avebury House, 9 Eveleyn Couzins Avenue, Richmond",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6ae3cb44de300e00451ddf77",
+    "description": "Mobile library, stories, games and park paddling. Supervise children; no lifeguard. Location may change in severe weather.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "09:00",
+    "endTime": "14:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "wildlife-photographer-christchurch-2026",
+    "title": "Wildlife Photographer of the Year",
+    "date": "2026-11-07",
+    "region": "central",
+    "venue": "Canterbury Museum Pop-Up, 66 Gloucester Street",
+    "category": "exhibitions",
+    "type": "culture",
+    "cost": "Free",
+    "url": "https://www.canterburymuseum.com/explore/latest-news/wildlife-photographer-of-the-year-comes-to-canterbury-museum-express-from-london",
+    "description": "Discover striking wildlife photography from around the world. Exhibition through 26 April; closed Christmas Day.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": true,
+    "startTime": "09:00",
+    "endTime": "17:30",
+    "priceTier": "Free",
+    "occurrences": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31",
+      "2027-02-01",
+      "2027-02-02",
+      "2027-02-03",
+      "2027-02-04",
+      "2027-02-05",
+      "2027-02-06",
+      "2027-02-07",
+      "2027-02-08",
+      "2027-02-09",
+      "2027-02-10",
+      "2027-02-11",
+      "2027-02-12",
+      "2027-02-13",
+      "2027-02-14",
+      "2027-02-15",
+      "2027-02-16",
+      "2027-02-17",
+      "2027-02-18",
+      "2027-02-19",
+      "2027-02-20",
+      "2027-02-21",
+      "2027-02-22",
+      "2027-02-23",
+      "2027-02-24",
+      "2027-02-25",
+      "2027-02-26",
+      "2027-02-27",
+      "2027-02-28",
+      "2027-03-01",
+      "2027-03-02",
+      "2027-03-03",
+      "2027-03-04",
+      "2027-03-05",
+      "2027-03-06",
+      "2027-03-07",
+      "2027-03-08",
+      "2027-03-09",
+      "2027-03-10",
+      "2027-03-11",
+      "2027-03-12",
+      "2027-03-13",
+      "2027-03-14",
+      "2027-03-15",
+      "2027-03-16",
+      "2027-03-17",
+      "2027-03-18",
+      "2027-03-19",
+      "2027-03-20",
+      "2027-03-21",
+      "2027-03-22",
+      "2027-03-23",
+      "2027-03-24",
+      "2027-03-25",
+      "2027-03-26",
+      "2027-03-27",
+      "2027-03-28",
+      "2027-03-29",
+      "2027-03-30",
+      "2027-03-31",
+      "2027-04-01",
+      "2027-04-02",
+      "2027-04-03",
+      "2027-04-04",
+      "2027-04-05",
+      "2027-04-06",
+      "2027-04-07",
+      "2027-04-08",
+      "2027-04-09",
+      "2027-04-10",
+      "2027-04-11",
+      "2027-04-12",
+      "2027-04-13",
+      "2027-04-14",
+      "2027-04-15",
+      "2027-04-16",
+      "2027-04-17",
+      "2027-04-18",
+      "2027-04-19",
+      "2027-04-20",
+      "2027-04-21",
+      "2027-04-22",
+      "2027-04-23",
+      "2027-04-24",
+      "2027-04-25",
+      "2027-04-26"
+    ],
+    "scheduleType": "ongoing",
+    "endDate": "2027-04-26"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "canterbury-smash-community-2026",
+    "title": "Super Smash Community Day - Canterbury v Auckland",
+    "date": "2026-12-30",
+    "region": "central",
+    "venue": "Hagley Oval, Christchurch",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Free entry",
+    "url": "https://www.canterburycricket.org.nz/cricket-tickets-and-memberships/",
+    "description": "Watch the Kings and Magicians play the Aces and Hearts. Start times differ across published pages; check current organiser schedule before travelling.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "canterbury-smash-otago-2027",
+    "title": "Super Smash - Canterbury v Otago",
+    "date": "2027-01-04",
+    "region": "central",
+    "venue": "Hagley Oval, Christchurch",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Price TBC",
+    "url": "https://www.canterburycricket.org.nz/cricket-tickets-and-memberships/",
+    "description": "Canterbury Magicians v Otago Sparks at 2 pm; Canterbury Kings v Otago Volts at 5:45 pm.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "14:00",
+    "priceUnknown": true
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "canterbury-smash-northern-2027",
+    "title": "Super Smash - Canterbury v Northern Brave",
+    "date": "2027-01-07",
+    "region": "central",
+    "venue": "Hagley Oval, Christchurch",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Price TBC",
+    "url": "https://www.canterburycricket.org.nz/cricket-tickets-and-memberships/",
+    "description": "Canterbury Magicians v Northern Brave at noon; Canterbury Kings v Northern Brave at 3:45 pm.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "12:00",
+    "priceUnknown": true
   }
 ]
