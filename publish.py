@@ -50,7 +50,8 @@ def publish(root,out,cities):
                 page=re.sub(r'<details class="join" id="join">.*?</details>','<div id="join" hidden></div>',page,flags=re.S)
                 page=re.sub(r'<div id="installBanner".*?(?=<nav class="guides")', '',page,flags=re.S)
                 page=page.replace('<button id="installGuide" hidden>Add to home screen</button>',f'<a href="/app/{key}/">Plan outings</a>')
-                page=page.replace('a local whānau','a New Zealand whānau').replace('<nav class="edition-links"','<a href="/">What’s On NZ ↑</a><nav class="edition-links"')
+                page=page.replace('a local whānau','a New Zealand whānau')
+                page=re.sub(r'<nav class="edition-links".*?</nav>', '', page, flags=re.S)
                 target=dest/relative
                 target.parent.mkdir(exist_ok=True)
                 target.write_text(page)

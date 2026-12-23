@@ -36,6 +36,8 @@ edition=(shared/'edition.js').read_text()
 assert 'startsWith(EDITION.base)' in edition
 edition=edition.replace('startsWith(EDITION.base)',"startsWith('/app/'+EDITION.id+'/')")
 planner=(shared/'planner.js').read_text()
+# Bundle the same navigation without importing the guide's planner state.
+(out/'menu.js').write_text(planner.split('// Shared platform menu (also bundled independently for the directory and app).\n',1)[1])
 young=re.search(r'function forYoung\(ev\) \{.*?\n\}',planner,re.S).group()
 (out/'shared.js').write_text('\n'.join([edition,*[(shared/file).read_text() for file in ('event-dates.js','event-catalogue.js')],young]))
 links=[]

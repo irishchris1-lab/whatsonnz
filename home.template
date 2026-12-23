@@ -79,6 +79,7 @@ details[open] summary:after {content:'−'}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon180.png">
+<script src="/menu.js" defer></script>
 <script src="/install.js" defer></script>
 </head>
 <body id="top" class="directory">
