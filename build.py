@@ -75,7 +75,7 @@ if __name__ == '__main__':
     cards,soon=directory(root)
     css=(root/'css/guide.css').read_text()
     masthead=next(line.strip() for line in (root/'templates/home.html').read_text().splitlines() if '<div class="masthead-top">' in line)
-    top=masthead.replace('<span>@@label@@</span>', '<span class="brand">What’s On <b>NZ</b></span>')
+    top=masthead.replace('<span>@@label@@</span>', '')
     assert 'data-mode="night"' in top and 'data-mode="day"' in top
     page=(HERE/'home.template').read_text().replace('@@GUIDE_CSS@@',css).replace('@@MASTHEAD_TOP@@',top).replace('@@SOON@@',soon).replace('@@CITIES@@',cards)
     assert '@@' not in page

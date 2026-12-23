@@ -13,8 +13,8 @@
 @@GUIDE_CSS@@
 .directory .switch svg {display:block}
 .directory .switch button {height:40px}
-.brand {font:600 clamp(1.6rem,3vw,2.25rem)/1 var(--serif);letter-spacing:-.055em}
-.brand b,.directory h1 em {color:var(--accent)}
+#top .masthead-top .switch {margin-left:auto;margin-right:0}
+.directory h1 em {color:var(--accent)}
 .directory .masthead-top {padding:10px 0;border-color:var(--line)}
 .directory .masthead h1 {margin:clamp(18px,3vw,34px) 0 14px;font-size:clamp(2.6rem,12.6vw,5.7rem);letter-spacing:-.058em}
 .directory h1 em {position:relative;font-weight:400}
@@ -85,7 +85,7 @@ details[open] summary:after {content:'−'}
 <body id="top" class="directory">
 <header class="masthead">
 @@MASTHEAD_TOP@@
-<h1>Where to <em>next?<svg viewBox="0 0 160 18" aria-hidden="true"><path fill="currentColor" d="M1 14Q66 -6 159 7Q163 10 153 11Q70 5 4 18Z"/></svg></em></h1>
+<h1>What’s On <em>NZ?<svg viewBox="0 0 160 18" aria-hidden="true"><path fill="currentColor" d="M1 14Q66 -6 159 7Q163 10 153 11Q70 5 4 18Z"/></svg></em></h1>
 <p>Family events and days out in Aotearoa.</p>
 </header>
 <main class="event-home">
