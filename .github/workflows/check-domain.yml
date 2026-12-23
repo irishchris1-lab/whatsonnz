@@ -1,0 +1,38 @@
+name: Check national domain
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/check-domain.yml']
+    branches: [main]
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Check public DNS, certificates and homepage
+        shell: bash
+        run: |
+          for host in whatsonnz.co.nz www.whatsonnz.co.nz; do
+            echo "$host"
+            getent ahostsv4 "$host" | awk '/STREAM/{print $1}' || true
+            if command -v dig >/dev/null; then dig +short "$host" A; fi
+            openssl s_client -connect "$host:443" -servername "$host" </dev/null 2>/dev/null | openssl x509 -noout -dates -ext subjectAltName | cut -c1-180 || true
+          done
+          failed=0
+          for url in https://whatsonnz.co.nz/ https://www.whatsonnz.co.nz/ http://whatsonnz.co.nz/ http://www.whatsonnz.co.nz/; do
+            echo "$url"
+            if end=$(curl -sSL --max-time 15 --max-redirs 4 --proto '=http,https' -o "$RUNNER_TEMP/page" -w '%{http_code} %{url_effective}' "$url"); then
+              echo "$end"
+              if grep -Fq 'https://whatsonwellington.co.nz/this-weekend/' "$RUNNER_TEMP/page" && grep -q 'What’s On NZ' "$RUNNER_TEMP/page"; then
+                echo "National directory confirmed"
+              else
+                echo "Unexpected page"
+                failed=1
+              fi
+              if [[ "$end" != "200 https://whatsonnz.co.nz/" ]]; then failed=1; fi
+            else
+              failed=1
+            fi
+          done
+          exit "$failed"
