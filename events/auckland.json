@@ -617,5 +617,988 @@
     "startTime": "14:00",
     "endTime": "15:30",
     "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "skycity-new-year-races-2027",
+    "title": "SkyCity New Year’s Day Races",
+    "date": "2027-01-01",
+    "region": "central",
+    "venue": "Ellerslie Racecourse, Auckland",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Adults from $15; accompanied under-15s free; check booking fees",
+    "url": "https://www.aucklandracing.co.nz/racedays/new-years-day-races/",
+    "description": "Gates 11:30 am, first race 12:35 pm. Free kids’ activities and room for a picnic.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "11:30",
+    "priceTier": "$"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "marble-mania-titirangi-2027",
+    "title": "Marble Mania",
+    "date": "2027-01-06",
+    "region": "west",
+    "venue": "Titirangi Library, 500 South Titirangi Road",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/school-holidays-titirangi-library/",
+    "description": "Make marble mazes, play games and create a pouch.",
+    "family": "Ages 5+",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "summer-raceday-ellerslie-2027",
+    "title": "Summer Raceday",
+    "date": "2027-01-09",
+    "region": "central",
+    "venue": "Ellerslie Racecourse, Auckland",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Free general entry",
+    "url": "https://www.aucklandracing.co.nz/racedays/summer-raceday/",
+    "description": "First race at 12:20 pm. Mini golf, bouncy castle, swingball and giant games.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "11:30",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "wild-weather-titirangi-2027",
+    "title": "Ready for Wild Weather",
+    "date": "2027-01-14",
+    "region": "west",
+    "venue": "Titirangi Library, 500 South Titirangi Road",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/school-holidays-titirangi-library/",
+    "description": "Build with LEGO and learn emergency planning with Auckland Emergency Management.",
+    "family": "Ages 5+",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "how-to-tame-dino-2027",
+    "title": "How to Tame Your Dino",
+    "date": "2027-01-16",
+    "region": "central",
+    "venue": "Auckland Museum, South Atrium Orientation Space, Parnell",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "$5 per person; under 3 free with ticket; bookings advised",
+    "url": "https://www.aucklandmuseum.com/visit/whats-on/events/how-to-tame-a-dino",
+    "description": "Dinosaur show, about 25 minutes. Performances 10 am, 11 am, 1 pm and 2 pm. No shows 19 or 26 Jan; relaxed performance 24 Jan at 2 pm.",
+    "family": "Best ages 5-10",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "10:25",
+    "priceTier": "$",
+    "occurrences": [
+      {
+        "date": "2027-01-16",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-16",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-16",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-16",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-18",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-18",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-18",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-18",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-20",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-20",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-20",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-20",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-22",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-22",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-22",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-22",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-23",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-23",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-23",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-23",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-25",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-25",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-25",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-25",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-27",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-27",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-27",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-27",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-28",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-28",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-28",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-28",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-29",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-29",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-29",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-29",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      },
+      {
+        "date": "2027-02-01",
+        "startTime": "10:00",
+        "endTime": "10:25"
+      },
+      {
+        "date": "2027-02-01",
+        "startTime": "11:00",
+        "endTime": "11:25"
+      },
+      {
+        "date": "2027-02-01",
+        "startTime": "13:00",
+        "endTime": "13:25"
+      },
+      {
+        "date": "2027-02-01",
+        "startTime": "14:00",
+        "endTime": "14:25"
+      }
+    ]
+  },
+  {
+    "edition": "auckland",
+    "publicId": "dream-crew-maritime-2027",
+    "title": "Dream Crew - Maritime Museum",
+    "date": "2027-01-18",
+    "region": "central",
+    "venue": "New Zealand Maritime Museum, corner Quay and Hobson Streets",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "$5 per person; bookings advised",
+    "url": "https://www.maritimemuseum.co.nz/events/january-school-holidays-or-dream-crew",
+    "description": "Self-led waka trail and pompom fish craft. Weekdays only; last entry 2 pm.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "14:30",
+    "priceTier": "$",
+    "occurrences": [
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29"
+    ]
+  },
+  {
+    "edition": "auckland",
+    "publicId": "tiny-spiny-titirangi-2027",
+    "title": "Tiny Spiny - Author Visit and Clay Craft",
+    "date": "2027-01-21",
+    "region": "west",
+    "venue": "Titirangi Library, 500 South Titirangi Road",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/school-holidays-titirangi-library/",
+    "description": "Meet the author and make a clay creation.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:30",
+    "endTime": "11:30",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "family-raceday-ellerslie-2027",
+    "title": "Family Raceday",
+    "date": "2027-01-30",
+    "region": "central",
+    "venue": "Ellerslie Racecourse, Auckland",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Free general entry",
+    "url": "https://www.aucklandracing.co.nz/racedays/family-raceday/",
+    "description": "First race at 12:55 pm. Ponies, bouncy castle, mini golf and face painting.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "11:30",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "waitangi-waititi-2027",
+    "title": "Waitangi @ Waititi",
+    "date": "2027-02-06",
+    "region": "west",
+    "venue": "Parrs Park, 471-479 West Coast Road, Glen Eden",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free entry and kids’ rides; food extra",
+    "url": "https://waipareira.com/events/waitangi-waititi-2027",
+    "description": "Whānau festival with live music, free kids’ rides, kai and craft stalls.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "09:00",
+    "endTime": "16:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "auckland-lantern-festival-2027",
+    "title": "BNZ Auckland Lantern Festival",
+    "date": "2027-02-18",
+    "region": "south",
+    "venue": "Manukau Sports Bowl, Manukau",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free; tickets required (release early 2027)",
+    "url": "https://www.aucklandnz.com/lantern",
+    "description": "More than 500 lanterns, performances and rides. Thu-Fri 5-10:30 pm, Sat-Sun 4-10:30 pm. Fireworks Fri-Sun 9:50 pm. Ride prices not confirmed.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "17:00",
+    "endTime": "22:30",
+    "priceTier": "Free",
+    "occurrences": [
+      {
+        "date": "2027-02-18",
+        "startTime": "17:00",
+        "endTime": "22:30"
+      },
+      {
+        "date": "2027-02-19",
+        "startTime": "17:00",
+        "endTime": "22:30"
+      },
+      {
+        "date": "2027-02-20",
+        "startTime": "16:00",
+        "endTime": "22:30"
+      },
+      {
+        "date": "2027-02-21",
+        "startTime": "16:00",
+        "endTime": "22:30"
+      }
+    ]
+  },
+  {
+    "edition": "auckland",
+    "publicId": "movies-parrs-park-toy-story-5-2027",
+    "title": "Movies in Parks - Toy Story 5",
+    "date": "2027-02-19",
+    "region": "west",
+    "venue": "Parrs Park, Glen Eden",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free; no tickets",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2027/02/movies-in-parks-toy-story-5/",
+    "description": "Bring a picnic and watch Toy Story 5 outdoors. Movie starts 7:30 pm (PG).",
+    "family": "PG",
+    "pick": false,
+    "indoor": false,
+    "startTime": "17:30",
+    "endTime": "21:30",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "glenbrook-steam-train-summer-2026",
+    "title": "Glenbrook Vintage Railway Steam Train Experience",
+    "date": "2026-12-27",
+    "region": "franklin",
+    "venue": "Glenbrook Station Road, Waiuku",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "$27 adult, $13 ages 2-14, under 2 free; family $69",
+    "url": "https://www.gvr.org.nz/experiences/steam",
+    "description": "Approximate 70-minute return steam train trip. Trains depart 10 am, 11:30 am, 1 pm and 2:30 pm on listed dates. Playground and picnic area.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "10:00",
+    "endTime": "11:10",
+    "priceTier": "$",
+    "occurrences": [
+      {
+        "date": "2026-12-27",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2026-12-27",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2026-12-27",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2026-12-27",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2026-12-28",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2026-12-28",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2026-12-28",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2026-12-28",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-01",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-01",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-01",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-01",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-02",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-02",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-02",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-02",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-03",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-03",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-03",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-03",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-04",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-04",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-04",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-04",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-10",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-10",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-10",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-10",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-17",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-24",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-01-31",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-02-01",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-02-01",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-02-01",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-02-01",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-02-28",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-02-28",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-02-28",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-02-28",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      }
+    ]
+  },
+  {
+    "edition": "auckland",
+    "publicId": "cornwall-park-scavenger-hunt-2026",
+    "title": "Cornwall Park Summer Scavenger Hunt",
+    "date": "2026-12-01",
+    "region": "central",
+    "venue": "Cornwall Park, Green Lane West, Epsom",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Free",
+    "url": "https://cornwallpark.co.nz/summer",
+    "description": "Self-guided hunt through the park. Print the sheet before setting off or collect it from Huia Lodge (closed 25-26 Dec, 1-2 Jan). Bring a pen.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": false,
+    "startTime": "07:00",
+    "endTime": "21:00",
+    "priceTier": "Free",
+    "occurrences": [
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25",
+      "2026-12-26",
+      "2026-12-27",
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31",
+      "2027-01-01",
+      "2027-01-02",
+      "2027-01-03",
+      "2027-01-04",
+      "2027-01-05",
+      "2027-01-06",
+      "2027-01-07",
+      "2027-01-08",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-11",
+      "2027-01-12",
+      "2027-01-13",
+      "2027-01-14",
+      "2027-01-15",
+      "2027-01-16",
+      "2027-01-17",
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22",
+      "2027-01-23",
+      "2027-01-24",
+      "2027-01-25",
+      "2027-01-26",
+      "2027-01-27",
+      "2027-01-28",
+      "2027-01-29",
+      "2027-01-30",
+      "2027-01-31",
+      "2027-02-01",
+      "2027-02-02",
+      "2027-02-03",
+      "2027-02-04",
+      "2027-02-05",
+      "2027-02-06",
+      "2027-02-07",
+      "2027-02-08",
+      "2027-02-09",
+      "2027-02-10",
+      "2027-02-11",
+      "2027-02-12",
+      "2027-02-13",
+      "2027-02-14",
+      "2027-02-15",
+      "2027-02-16",
+      "2027-02-17",
+      "2027-02-18",
+      "2027-02-19",
+      "2027-02-20",
+      "2027-02-21",
+      "2027-02-22",
+      "2027-02-23",
+      "2027-02-24",
+      "2027-02-25",
+      "2027-02-26",
+      "2027-02-27",
+      "2027-02-28"
+    ],
+    "scheduleType": "ongoing",
+    "endDate": "2027-02-28"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "auckland-anniversary-regatta-2027",
+    "title": "Auckland Anniversary Day Regatta",
+    "date": "2027-02-01",
+    "region": "central",
+    "venue": "Auckland waterfront, Viaduct Harbour and Westhaven",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Free to watch",
+    "url": "https://regatta.org.nz/regatta-participants/schedule-of-regatta-events/",
+    "description": "Dragon boats 9 am-4 pm at Viaduct, tugboat race at Westhaven 10-10:45 am, sail-past 12:05 pm, classic yachts at Ōrākei Wharf 1 pm.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "09:00",
+    "endTime": "16:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "auckland-art-gallery-lunar-new-year-2027",
+    "title": "Lunar New Year at Auckland Art Gallery",
+    "date": "2027-02-13",
+    "region": "central",
+    "venue": "Auckland Art Gallery, corner Kitchener and Wellesley Streets",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free",
+    "url": "https://www.aucklandartgallery.com/visit/events/lunar-new-year",
+    "description": "Lion dances 10 am and 2 pm, diabolo 10:30 am and 3 pm, crafts and K-pop. Bring ear protection if sensitive to drums.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "17:00",
+    "priceTier": "Free"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "byte-sized-voyagers-takaanini-2027",
+    "title": "Byte-Sized Voyagers STEM Event",
+    "date": "2027-01-20",
+    "region": "south",
+    "venue": "Takaanini Library & Community Hub, 30 Walters Road",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; online booking essential",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2027/01/raumati-takaanini-school-holiday-programme/",
+    "description": "Coding, electronics and hands-on experiments. Two one-hour sessions from 2 pm and 3 pm.",
+    "family": "Ages 8+",
+    "pick": false,
+    "indoor": true,
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "priceTier": "Free",
+    "occurrences": [
+      {
+        "date": "2027-01-20",
+        "startTime": "14:00",
+        "endTime": "15:00"
+      },
+      {
+        "date": "2027-01-20",
+        "startTime": "15:00",
+        "endTime": "16:00"
+      }
+    ]
   }
 ]
