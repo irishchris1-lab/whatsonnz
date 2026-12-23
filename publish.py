@@ -1,0 +1,69 @@
+"""Publish static national editions using the Wellington guide compiler."""
+import importlib.util, json, re, shutil, tempfile
+from pathlib import Path
+from build import HERE
+
+PICKS = {
+    'auckland': ['motat-summer-holiday-2026','punanga-pohewa-waka-dreams-2026'],
+    'christchurch': ['air-force-museum-summer-trail-2026','still-life-studio-2026'],
+    'tauranga': ['tauranga-summer-carnival-2026','surfbreaker-triathlon-2026']
+}
+
+def publish(root,out,cities):
+    spec=importlib.util.spec_from_file_location('compiler',root/'scripts/build-guides.py')
+    compiler=importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(compiler)
+    compiler.CONFIGS=cities
+    sites={k:c['base'] for k,c in cities.items() if c['status']=='live'}
+    host='https://whatsonnz.co.nz'
+    urls=[host+'/']
+    for key,base in sites.items():
+        if key=='wellington': continue
+        city=cities[key]
+        assert city['origin']==host and base=='/'+key+'/'
+        dest=out/key
+        # Stage the shared compiler output privately and copy only public assets.
+        with tempfile.TemporaryDirectory() as tmp:
+            compiler.generate(key,city,Path(tmp),sites,False)
+            src=Path(tmp)/key
+            shutil.copytree(src/'css',dest/'css')
+            (dest/'js').mkdir()
+            for name in ('edition','event-catalogue','event-dates','planner','script'):
+                code=(src/'js'/(name+'.js')).read_text().replace('welly-theme','whatsonnz-theme')
+                if name=='script':
+                    code=code[code.index('const MONTHS_FULL'):]
+                    code=code[:code.index('    // Install banner')]+code[code.index('\n  }',code.index('    // Install banner')):]
+                    code=code[:code.index('  let firebaseReady')]+'  const firebaseReady = false;\n'+code[code.index('  const EVENT_TYPE_MAP'):]
+                    code=code[:code.index('  function loadFirestoreEvents()')]+code[code.index('  function showToast('):]
+                if name=='planner':
+                    code=re.sub(r"(?m)^.*byID\('installGuide'\).*?$",'',code)
+                if name=='edition':
+                    code=code.split('// Shared Firebase')[0]
+                (dest/'js'/(name+'.js')).write_text(code)
+            for f in src.rglob('index.html'):
+                relative=f.relative_to(src)
+                if 'admin' in relative.parts: continue
+                page=f.read_text().replace('welly-theme','whatsonnz-theme')
+                page=re.sub(r'<script src="https://www.gstatic.com/firebasejs/[^"]+"></script>','',page)
+                page=re.sub(r"<script>\s+if \('serviceWorker' in navigator\).*?</script>",'<script src="/install.js" defer></script>',page,flags=re.S)
+                page=page.replace('href="manifest.json"','href="/manifest.webmanifest"').replace('icons/apple-touch-icon.png','/icon180.png').replace('icons/favicon-32.png','/icon192.png').replace('icons/icon-192.png','/icon192.png').replace(base+'icons/icon-512.png','/icon512.png')
+                page=re.sub(r'<details class="join" id="join">.*?</details>','<div id="join" hidden></div>',page,flags=re.S)
+                page=re.sub(r'<div id="installBanner".*?(?=<nav class="guides")', '',page,flags=re.S)
+                page=page.replace('<button id="installGuide" hidden>Add to home screen</button>',f'<a href="/app/{key}/">Plan outings</a>')
+                page=page.replace('a local whānau','a New Zealand whānau').replace('<nav class="edition-links"','<a href="/">What’s On NZ ↑</a><nav class="edition-links"')
+                target=dest/relative
+                target.parent.mkdir(exist_ok=True)
+                target.write_text(page)
+                url=host+base+('' if f.parent==src else f.parent.name+'/')
+                assert f'rel="canonical" href="{url}"' in page
+                urls.append(url)
+        shutil.copy(HERE/'artwork'/(key+'-outing.svg'),dest/'outing.svg')
+        records=json.loads((HERE/'events'/(key+'.json')).read_text())
+        for event in records:
+            assert event['edition']==key and event['region'] in city['areas']
+            if event['publicId'] in PICKS[key]:
+                event.update(pick=True,pickWeek='2026-12-21',img=base+('guide.svg' if event['publicId']==PICKS[key][0] else 'outing.svg'),imgAlt=city['name']+' outing illustration')
+        shutil.copy(HERE/'artwork'/(key+'.svg'), dest/'guide.svg')
+        (dest/'js/events-data.js').write_text('const STATIC_EVENTS = '+json.dumps(records,ensure_ascii=False)+';\n')
+    (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+host+'/sitemap.xml\n')
+    (out/'sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')

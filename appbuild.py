@@ -2,7 +2,8 @@
 from pathlib import Path
 from html import escape
 import hashlib, json, re, shutil, struct, sys, zlib
-from build import HERE, directory
+from build import HERE, directory, editions
+from publish import publish
 
 root, out = map(Path,sys.argv[1:])
 directory(root) # validate canonical URLs
@@ -39,16 +40,17 @@ young=re.search(r'function forYoung\(ev\) \{.*?\n\}',planner,re.S).group()
 (out/'shared.js').write_text('\n'.join([edition,*[(shared/file).read_text() for file in ('event-dates.js','event-catalogue.js')],young]))
 links=[]
 template=(HERE/'app.template').read_text()
-for path in sorted((root/'editions').glob('*/config.json')):
-    city=json.loads(path.read_text())
+cities=editions(root)
+publish(root,out,cities)
+for key,city in cities.items():
     if city['status']!='live': continue
-    key=path.parent.name
+
     assert re.fullmatch('[a-z][a-z0-9-]*',key)
     dest=out/'app'/key
     dest.mkdir()
     config={k:city[k] for k in ('name','origin','areas','groups','centres','base')}
     config.update(id=key,preview=False)
-    data=shared if key=='wellington' else path.parent
+    data=shared if key=='wellington' else out/key/'js'
     shutil.copy(data/'events-data.js',dest/'events.js')
     links.append(f'<a class="action" data-city="{key}" href="/app/{key}/">{escape(city["name"])} →</a>')
     body=f'<script id="editionConfig" type="application/json">{json.dumps(config).replace("<", chr(92)+"u003c")}</script>'

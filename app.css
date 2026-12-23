@@ -38,3 +38,4 @@ label{font-size:14px;min-width:0}
 select{display:block;width:100%;font-size:16px;color:var(--ink);border-bottom:1px solid var(--line)}
 input{width:18px;height:18px;vertical-align:middle;accent-color:var(--accent)}
 #status:not(:empty){padding:10px 0;font-size:14px}
+#choose .action{display:flex;margin:10px 0;min-height:54px;border-radius:10px}

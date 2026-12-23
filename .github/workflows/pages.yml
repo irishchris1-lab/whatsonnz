@@ -39,10 +39,14 @@ jobs:
             templates
             css
             js
+            scripts
+            admin
           persist-credentials: false
       - run: |
           python3 build.py guides
           python3 appbuild.py guides public
+          node check.mjs public
+          python3 smoke.py public
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

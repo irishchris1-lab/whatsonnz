@@ -23,9 +23,18 @@ def art(key):
     file = HERE/'artwork'/(key+'.svg')
     return file.read_text() if file.is_file() else ''
 
-def directory(root):
+def editions(root):
     cities = {f.parent.name:json.loads(f.read_text()) for f in sorted((root/'editions').glob('*/config.json'))}
-    cards, soon = [], []
+    for key in ANNOUNCED:
+        if (HERE/'events'/(key+'.json')).exists():
+            cities[key].update(status='live',origin='https://whatsonnz.co.nz',email=cities['wellington']['email'])
+        else:
+            cities[key]['status']='preview'
+    return {k:cities[k] for k in ('wellington', *ANNOUNCED)}
+
+def directory(root):
+    cities=editions(root)
+    cards, soon, jumps = [], [], []
     for key in ANNOUNCED:
         if cities.get(key,{}).get('status') == 'preview':
             name=escape(cities[key]['name'])
@@ -41,7 +50,9 @@ def directory(root):
         links = ''.join(f'<a href="{url}{path}/">{icon(path)}{title}</a>' for path,title in GUIDES)
         links += f'<a href="/app/{key}/#Saved">{icon("saved")}Saved outings</a>'
         label = escape(city['label'].split(' / ')[0])
-        cards.append(f'''<article class="region">
+        if label==name: label=escape(city['label'].split(' / ')[-1])
+        jumps.append(f'<a href="#{key}">{name}</a>')
+        cards.append(f'''<article class="region" id="{key}">
         <div class="feature">
           <a class="city" href="{url}">
             <div class="copy"><span class="kicker">{label}</span>
@@ -56,6 +67,7 @@ def directory(root):
     if not cards:
         raise ValueError('No live editions')
     upcoming = '<section class="soon"><h2>Coming soon</h2><ul>'+''.join(soon)+'</ul></section>' if soon else ''
+    cards.insert(0,'<nav class="jump" aria-label="Jump to city">'+''.join(jumps)+'</nav>')
     return '\n'.join(cards), upcoming
 
 if __name__ == '__main__':

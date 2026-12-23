@@ -167,7 +167,7 @@ document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()})
 refresh();status();
 let started=false;
 async function connect(){
-  if(started||!navigator.onLine)return;
+  if(city.id!=='wellington'||started||!navigator.onLine)return;
   started=true;
   try{
     for(const lib of ['app','firestore']){

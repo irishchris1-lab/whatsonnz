@@ -301,6 +301,11 @@ details[open] summary:after {content:'−'}
  .region {margin-bottom:22px}
 }
 @media(max-width:355px){.directory .guides a{padding-inline:6px;gap:5px;font-size:.76rem}.guides svg{width:17px}.directory .masthead p{font-size:.87rem}}
+.jump{display:flex;gap:6px 20px;margin:0 0 14px;flex-wrap:wrap}
+.jump a{display:grid;place-items:center;color:var(--accent);font-weight:600;font-size:.95rem;min-height:44px;text-underline-offset:5px}
+.region{scroll-margin-top:14px}
+@media(max-width:540px){.jump{display:grid;grid-template-columns:1fr 1fr;gap:6px}.jump a{background:var(--panel);border-radius:10px;text-decoration:none}}
+@media(min-width:741px){.city h2{font-size:min(5vw,4rem)}}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon180.png">
@@ -313,7 +318,8 @@ details[open] summary:after {content:'−'}
 <p>Family events and days out in Aotearoa.</p>
 </header>
 <main class="event-home">
-<article class="region">
+<nav class="jump" aria-label="Jump to city"><a href="#wellington">Wellington</a><a href="#auckland">Auckland</a><a href="#christchurch">Christchurch</a><a href="#tauranga">Tauranga</a></nav>
+<article class="region" id="wellington">
         <div class="feature">
           <a class="city" href="https://whatsonwellington.co.nz/">
             <div class="copy"><span class="kicker">Pōneke</span>
@@ -357,14 +363,31 @@ details[open] summary:after {content:'−'}
         <details><summary>Browse by area</summary>
         <nav class="area-links" aria-label="Areas in Wellington"><a href="https://whatsonwellington.co.nz/?r=wellington"><span class="row-title">Wellington City</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=lower-hutt"><span class="row-title">Lower Hutt</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=upper-hutt"><span class="row-title">Upper Hutt</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=kapiti"><span class="row-title">Kāpiti Coast</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=porirua"><span class="row-title">Porirua</span><span aria-hidden="true">→</span></a><a href="https://whatsonwellington.co.nz/?r=wairarapa"><span class="row-title">Wairarapa</span><span aria-hidden="true">→</span></a></nav></details>
         </article>
-<section class="soon"><h2>Coming soon</h2><ul><li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
+<article class="region" id="auckland">
+        <div class="feature">
+          <a class="city" href="https://whatsonnz.co.nz/auckland/">
+            <div class="copy"><span class="kicker">Tāmaki Makaurau</span>
+            <h2>Auckland</h2><span class="go"><span>Explore events</span><span aria-hidden="true">→</span></span></div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
 <path fill="#9cd6de" d="M0 0h360v130H0z"/><circle cx="245" cy="49" r="33" fill="#ffedb5"/>
 <path fill="#5c979a" d="M0 81l46-16 73 20 100-4 34-10 25-14 9-1 28 15 45 9v39H0z"/>
 <path fill="#16798b" d="M0 88h360v42H0z"/><path fill="#1b405b" d="M0 99V76h22V59h18v23h13V50h17v23h19V62h14v26h20V45h18v20h8V53h20v30h16V71h13v24l28 5v4H0z"/>
 <path fill="#243242" d="M89 96l5-50-6-8v-4h6l3-30h2l2 30h7v4l-6 8 4 50Z"/><path stroke="#ffb74f" stroke-width="3" d="M88 38h20M58 58v10m72-17v11m27 1v17"/>
 <path fill="#fff7d6" d="M248 73v41h-26zm4 9l15 31h-15zm57-7v25h-15zm4 6l9 19h-9z"/><path fill="#e85c36" d="M219 116h52l-9 6h-36zm74-14h32l-6 5h-22z"/><path stroke="#99d4cf" stroke-width="2" d="M36 111h88m-21 7h96m75 3h77m-82-11h28"/>
 </svg>
-<h3>Auckland</h3></li><li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
+
+          </a>
+          <nav class="guides" aria-label="Auckland guides"><a href="https://whatsonnz.co.nz/auckland/this-weekend/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16m-11 5 2 2 4-4"/></svg>This weekend</a><a href="https://whatsonnz.co.nz/auckland/free-events/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h10l9 9-9 9-10-10zM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0"/></svg>Free events</a><a href="https://whatsonnz.co.nz/auckland/rainy-day-activities/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12a10 10 0 1 1 20 0q-2-2-5 0-5-2-10 0-3-2-5 0M12 11v8a2 2 0 0 0 4 0"/></svg>Rainy days</a><a href="https://whatsonnz.co.nz/auckland/school-holidays/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>School holidays</a><a href="https://whatsonnz.co.nz/auckland/under-fives/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 3q-4 5 1 4M9 11v1m6-1v1M9 15q3 4 6 0"/></svg>Under fives</a><a href="/app/auckland/#Saved"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 4 7 0 12 6C17 0 26 4 21 12Z"/></svg>Saved outings</a></nav>
+        </div>
+        <details><summary>Browse by area</summary>
+        <nav class="area-links" aria-label="Areas in Auckland"><a href="https://whatsonnz.co.nz/auckland/?r=central"><span class="row-title">Central Auckland</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/auckland/?r=north-shore"><span class="row-title">North Shore</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/auckland/?r=west"><span class="row-title">West Auckland</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/auckland/?r=east"><span class="row-title">East Auckland</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/auckland/?r=south"><span class="row-title">South Auckland</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/auckland/?r=hibiscus-coast"><span class="row-title">Hibiscus Coast</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/auckland/?r=rodney"><span class="row-title">Rodney</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/auckland/?r=franklin"><span class="row-title">Franklin</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/auckland/?r=islands"><span class="row-title">Hauraki Gulf Islands</span><span aria-hidden="true">→</span></a></nav></details>
+        </article>
+<article class="region" id="christchurch">
+        <div class="feature">
+          <a class="city" href="https://whatsonnz.co.nz/christchurch/">
+            <div class="copy"><span class="kicker">Ōtautahi</span>
+            <h2>Christchurch</h2><span class="go"><span>Explore events</span><span aria-hidden="true">→</span></span></div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
 <path fill="#e6c8cc" d="M0 0h360v130H0z"/><circle cx="253" cy="44" r="32" fill="#fff2ce"/>
 <path fill="#8e849e" d="M0 64l59-18 17 6 30-19 20 13 42-30 39 32 15-12 46 24 24-8 68 17v30H0Z"/><path fill="#fff8e3" d="M139 37l29-21 31 26-21-10-8 5-8-9-7 8-5-3zm-50 7l17-11 13 9-11-3-6 5-3-3z"/>
 <path fill="#526f62" d="M0 77l27-25 62 13 38-9 62 20 49-24 53 3 69-23v87H0Z"/>
@@ -375,7 +398,19 @@ details[open] summary:after {content:'−'}
 <path fill="#234657" d="M98 55h14v24H98zm20 0h17v24h-17zm22 0h17v24h-17zm22 0h17v24h-17zm22 0h17v24h-17zm22 0h17v24h-17zm22 0h23v24h-23z"/>
 <path stroke="#fbb977" stroke-width="3" d="M98 92h122m-122 8h122"/><circle fill="#fff2d4" cx="240" cy="95" r="6"/>
 </svg>
-<h3>Christchurch</h3></li><li><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
+
+          </a>
+          <nav class="guides" aria-label="Christchurch guides"><a href="https://whatsonnz.co.nz/christchurch/this-weekend/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16m-11 5 2 2 4-4"/></svg>This weekend</a><a href="https://whatsonnz.co.nz/christchurch/free-events/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h10l9 9-9 9-10-10zM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0"/></svg>Free events</a><a href="https://whatsonnz.co.nz/christchurch/rainy-day-activities/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12a10 10 0 1 1 20 0q-2-2-5 0-5-2-10 0-3-2-5 0M12 11v8a2 2 0 0 0 4 0"/></svg>Rainy days</a><a href="https://whatsonnz.co.nz/christchurch/school-holidays/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>School holidays</a><a href="https://whatsonnz.co.nz/christchurch/under-fives/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 3q-4 5 1 4M9 11v1m6-1v1M9 15q3 4 6 0"/></svg>Under fives</a><a href="/app/christchurch/#Saved"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 4 7 0 12 6C17 0 26 4 21 12Z"/></svg>Saved outings</a></nav>
+        </div>
+        <details><summary>Browse by area</summary>
+        <nav class="area-links" aria-label="Areas in Christchurch"><a href="https://whatsonnz.co.nz/christchurch/?r=central"><span class="row-title">Central Christchurch</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/christchurch/?r=north"><span class="row-title">North Christchurch</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/christchurch/?r=east"><span class="row-title">East Christchurch</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/christchurch/?r=west"><span class="row-title">West Christchurch</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/christchurch/?r=south"><span class="row-title">South Christchurch</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/christchurch/?r=sumner"><span class="row-title">Sumner and Redcliffs</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/christchurch/?r=lyttelton"><span class="row-title">Lyttelton</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/christchurch/?r=banks-peninsula"><span class="row-title">Banks Peninsula</span><span aria-hidden="true">→</span></a></nav></details>
+        </article>
+<article class="region" id="tauranga">
+        <div class="feature">
+          <a class="city" href="https://whatsonnz.co.nz/tauranga/">
+            <div class="copy"><span class="kicker">Bay of Plenty</span>
+            <h2>Tauranga</h2><span class="go"><span>Explore events</span><span aria-hidden="true">→</span></span></div>
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 130" aria-hidden="true">
 <path fill="#ffbe83" d="M0 0h360v130H0z"/><circle cx="103" cy="49" r="33" fill="#fff0b5"/>
 <path fill="#ea8362" d="M0 72l65-13 40 10 80-8 175 19v20H0z"/>
 <path fill="#306352" d="M71 84q53-9 79-37l16-14 16-3 11-12 22 1 14 11 16 2 18 23 13 4 19 14 35 10z"/>
@@ -384,7 +419,14 @@ details[open] summary:after {content:'−'}
 <path fill="#ffe3a1" d="M0 110q62 14 148 0t212 5v15H0z"/><path fill="none" stroke="#fffae3" stroke-width="3" d="M0 106q51 14 144 0t216 5M32 88h72m44 4h53m-120 7h23m190-7h48"/>
 <path fill="#154f49" d="M0 130V73l16 43 9-27 1 28 29-28-11 24 39-12-29 22 44 7zm302 0l-17-18 25 8 14-27 1 25 35-29v41z"/>
 </svg>
-<h3>Tauranga</h3></li></ul></section>
+
+          </a>
+          <nav class="guides" aria-label="Tauranga guides"><a href="https://whatsonnz.co.nz/tauranga/this-weekend/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16v16H4zM8 3v4m8-4v4M4 10h16m-11 5 2 2 4-4"/></svg>This weekend</a><a href="https://whatsonnz.co.nz/tauranga/free-events/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h10l9 9-9 9-10-10zM9 9a1 1 0 1 1-2 0 1 1 0 0 1 2 0"/></svg>Free events</a><a href="https://whatsonnz.co.nz/tauranga/rainy-day-activities/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12a10 10 0 1 1 20 0q-2-2-5 0-5-2-10 0-3-2-5 0M12 11v8a2 2 0 0 0 4 0"/></svg>Rainy days</a><a href="https://whatsonnz.co.nz/tauranga/school-holidays/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg>School holidays</a><a href="https://whatsonnz.co.nz/tauranga/under-fives/"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 3q-4 5 1 4M9 11v1m6-1v1M9 15q3 4 6 0"/></svg>Under fives</a><a href="/app/tauranga/#Saved"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21 3 12C-2 4 7 0 12 6C17 0 26 4 21 12Z"/></svg>Saved outings</a></nav>
+        </div>
+        <details><summary>Browse by area</summary>
+        <nav class="area-links" aria-label="Areas in Tauranga"><a href="https://whatsonnz.co.nz/tauranga/?r=tauranga"><span class="row-title">Tauranga</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/tauranga/?r=mount-maunganui"><span class="row-title">Mount Maunganui</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/tauranga/?r=papamoa"><span class="row-title">Pāpāmoa</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/tauranga/?r=bethlehem"><span class="row-title">Bethlehem</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/tauranga/?r=greerton"><span class="row-title">Greerton</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/tauranga/?r=ohauiti"><span class="row-title">Ohauiti</span><span aria-hidden="true">→</span></a><a href="https://whatsonnz.co.nz/tauranga/?r=welcome-bay"><span class="row-title">Welcome Bay</span><span aria-hidden="true">→</span></a></nav></details>
+        </article>
+
 </main>
 <footer><div class="footer-brand">What’s On NZ</div><span>No ads or sponsorships.</span><a href="#top">Back to top ↑</a></footer>
 <script>

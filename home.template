@@ -71,6 +71,11 @@ details[open] summary:after {content:'−'}
  .region {margin-bottom:22px}
 }
 @media(max-width:355px){.directory .guides a{padding-inline:6px;gap:5px;font-size:.76rem}.guides svg{width:17px}.directory .masthead p{font-size:.87rem}}
+.jump{display:flex;gap:6px 20px;margin:0 0 14px;flex-wrap:wrap}
+.jump a{display:grid;place-items:center;color:var(--accent);font-weight:600;font-size:.95rem;min-height:44px;text-underline-offset:5px}
+.region{scroll-margin-top:14px}
+@media(max-width:540px){.jump{display:grid;grid-template-columns:1fr 1fr;gap:6px}.jump a{background:var(--panel);border-radius:10px;text-decoration:none}}
+@media(min-width:741px){.city h2{font-size:min(5vw,4rem)}}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/icon180.png">
