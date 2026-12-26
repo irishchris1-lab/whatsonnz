@@ -1453,8 +1453,214 @@
         "date": "2027-02-28",
         "startTime": "14:30",
         "endTime": "15:40"
+      },
+      {
+        "date": "2027-03-14",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-03-14",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-03-14",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-03-14",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-04-11",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-04-11",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-04-11",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-04-11",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-04-24",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-04-24",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-04-24",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-04-24",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-04-25",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-04-25",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-04-25",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-04-25",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-04-26",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-04-26",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-04-26",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-04-26",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-05-09",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-05-09",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-05-09",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-05-09",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-05-23",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-05-23",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-05-23",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-05-23",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-06-05",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-06-05",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-06-05",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-06-05",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-06-06",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-06-06",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-06-06",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-06-06",
+        "startTime": "14:30",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-06-07",
+        "startTime": "10:00",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-06-07",
+        "startTime": "11:30",
+        "endTime": "12:40"
+      },
+      {
+        "date": "2027-06-07",
+        "startTime": "13:00",
+        "endTime": "14:10"
+      },
+      {
+        "date": "2027-06-07",
+        "startTime": "14:30",
+        "endTime": "15:40"
       }
-    ]
+    ],
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Ja1240_%26_Ja1250_%288418215491%29.jpg/960px-Ja1240_%26_Ja1250_%288418215491%29.jpg",
+    "imgAlt": "Historic Glenbrook Vintage Railway locomotives pictured in 2013; not a guarantee of the train on your date",
+    "imgCredit": "Photo: GPS 56, Wikimedia Commons, CC BY 2.0 (resized)",
+    "imgSource": "https://commons.wikimedia.org/wiki/File:Ja1240_%26_Ja1250_%288418215491%29.jpg",
+    "imgLicense": "CC BY 2.0",
+    "imgLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
   },
   {
     "edition": "auckland",
@@ -2064,5 +2270,134 @@
     "ticketUrl": "https://feverup.com/m/828954",
     "description": "Explore interactive science: expand the universe, create a galaxy and see a supernova. Around 45 minutes; under 16s need an accompanying adult. Book a timed entry and check holiday availability; tickets currently advertised through 14 February.",
     "pick": false
+  },
+  {
+    "edition": "auckland",
+    "publicId": "march-triceratops-auckland-museum-2026",
+    "title": "March of the Triceratops",
+    "date": "2026-10-24",
+    "region": "central",
+    "venue": "Auckland Museum, Auckland Domain",
+    "category": "exhibitions",
+    "type": "culture",
+    "cost": "$29.90 adult; $19.90 ages 5-15; under 5 free; family $90",
+    "priceTier": "$$",
+    "url": "https://www.aucklandmuseum.com/visit/exhibitions/march-of-the-triceratops",
+    "description": "See five real Triceratops skeletons, an animatronic calf, fossils and interactive exhibits. Open 9 am-5 pm in school holidays, weekends and public holidays; otherwise 10 am-5 pm. Check museum hours.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "scheduleType": "ongoing",
+    "endDate": "2027-04-26",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Leiden_Triceratops_herd.jpg/960px-Leiden_Triceratops_herd.jpg",
+    "imgAlt": "The same Triceratops herd at Naturalis in Leiden in 2024, not the Auckland installation",
+    "imgCredit": "Photo: Jan-Willem Doornenbal, Wikimedia Commons, CC BY 2.0 (resized)",
+    "imgSource": "https://commons.wikimedia.org/wiki/File:Leiden_Triceratops_herd.jpg",
+    "imgLicense": "CC BY 2.0",
+    "imgLicenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "sculpture-in-gardens-auckland-2026",
+    "title": "Sculpture in the Gardens",
+    "date": "2026-11-14",
+    "region": "south",
+    "venue": "Auckland Botanic Gardens, 102 Hill Road, Manurewa",
+    "category": "exhibitions",
+    "type": "outdoor",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://aucklandbotanicgardens.co.nz/whats-on/events/sculpture-in-the-gardens/",
+    "description": "Follow a 1.7 km accessible sculpture trail, with work by 15 artists. Free map and kids’ trail guide from the visitor centre.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "08:00",
+    "endTime": "16:30",
+    "scheduleType": "ongoing",
+    "endDate": "2027-02-28"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "matakana-village-farmers-market-2027",
+    "title": "Matakana Village Farmers’ Market",
+    "date": "2027-01-02",
+    "region": "rodney",
+    "venue": "Matakana Village, Matakana",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free entry; food and purchases extra",
+    "priceTier": "Free",
+    "url": "https://www.matakanavillage.co.nz/market/",
+    "description": "Explore the riverside market with live music, local food and a treehouse/natural playground.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "08:00",
+    "endTime": "13:00",
+    "occurrences": [
+      "2027-01-02",
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+    ]
+  },
+  {
+    "edition": "auckland",
+    "publicId": "exploring-sculptures-together-2027-01-18",
+    "title": "Exploring Sculptures Together",
+    "date": "2027-01-18",
+    "region": "south",
+    "venue": "Huakaiwaka Visitor Centre, Auckland Botanic Gardens",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://www.aucklandbotanicgardens.co.nz/whats-on/events/exploring-sculptures-together-january/",
+    "description": "Make cardboard sculptures using supplied materials. Drop in.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "11:00",
+    "endTime": "13:30"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "make-mini-clay-creation-2027-01-19",
+    "title": "Make a Mini Clay Creation",
+    "date": "2027-01-19",
+    "region": "south",
+    "venue": "Huakaiwaka Visitor Centre, Auckland Botanic Gardens",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://www.aucklandbotanicgardens.co.nz/whats-on/events/make-a-mini-clay-creation/",
+    "description": "Create a mini clay sculpture; children must be supervised.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "12:00"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "origami-flower-botanic-gardens-2027-01-05",
+    "title": "Craft an Origami Flower",
+    "date": "2027-01-05",
+    "region": "south",
+    "venue": "Huakaiwaka Visitor Centre, Auckland Botanic Gardens",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://www.aucklandbotanicgardens.co.nz/whats-on/events/craft-an-origami-flower/",
+    "description": "Fold paper flowers; children must be supervised.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "12:00"
   }
 ]
