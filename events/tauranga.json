@@ -52,10 +52,10 @@
     "venue": "Memorial Park, Tauranga",
     "category": "festivals",
     "type": "festival",
-    "cost": "Free entry; rides and games cost extra",
+    "cost": "Free entry; ride Super Pass $49, under 1.1 m $29; coupons also available",
     "priceTier": "Free",
     "url": "https://mahonsamusements.co.nz/tauranga-summer-carnival-2026/",
-    "description": "Take the kids on carnival rides, play fairground games and enjoy evening food stalls. Opening is weather dependent; check organiser before leaving. Rides use paid coupons.",
+    "description": "Evening rides, fairground games and food stalls. Super Pass valid 6-9:30 pm, ride restrictions apply and Turbo Boost, food and games excluded. Individual rides take 4-7 coupons. Weather dependent; check organiser.",
     "family": "Family",
     "pick": false,
     "occurrences": [
@@ -291,10 +291,10 @@
     "venue": "Tauranga Racecourse, 1383 Cameron Road, Greerton",
     "category": "festivals",
     "type": "festival",
-    "cost": "Adults $15 online / $20 gate; under 18 free",
+    "cost": "Adults $15 online plus fee / $20 gate; under 18 free",
     "priceTier": "$",
     "url": "https://racingtauranga.co.nz/new-world-summer-festival-2027",
-    "description": "Family picnic day with live music, free children's entertainment, hobby horse races and activities alongside spectator horse racing.",
+    "description": "Family picnic day with live music, free children's entertainment, hobby horse races and activities alongside spectator horse racing. Bring a picnic and sealed non-alcoholic drinks; no dogs or BBQs.",
     "family": "Family",
     "pick": false
   },
@@ -1065,7 +1065,7 @@
     "type": "outdoor",
     "cost": "Advertised $15-$75 plus fees; check availability",
     "url": "https://bayparkspeedway.co.nz/race_schedule/bay-suer-sundown/",
-    "description": "Hokey Ashby Superstock Memorial and Midget Car Superstars. Gates 4:30 pm, rain date 29 December, free parking.",
+    "description": "Hokey Ashby Superstock Memorial and Midget Car Superstars are still scheduled. The North Island Sprintcar Championship portion has been postponed to the new year (date TBC). Gates 4:30 pm, free parking. Check organiser for weather and programme changes.",
     "family": "Family",
     "pick": false,
     "indoor": false,
@@ -1833,5 +1833,198 @@
     "url": "https://www.whatsontauranga.co.nz/event-details/tctl/24198_eventdetails/event/8a551c6e-334a-443b-bd09-71a70637160a",
     "description": "A community procession with music, decorated floats and a shared free meal. Optional non-perishable food donations for Tauranga Foodbank. Expect rolling road closures during the parade.",
     "pick": false
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "tauranga-library-pencil-canister-2027",
+    "title": "3D printing: design a pencil canister",
+    "date": "2027-01-06",
+    "region": "tauranga",
+    "venue": "Hawaiiki Creation Station, Tauranga Library, 95 Willow Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free session; optional $3 print",
+    "priceTier": "Free",
+    "url": "https://events.humanitix.com/3d-printing-for-kids-ages-8-12",
+    "description": "Design a pencil holder using a computer. Basic computer skills needed. Booking essential; adult must remain in the library.",
+    "family": "Ages 8-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "occurrences": [
+      {
+        "date": "2027-01-06",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "12:00",
+        "endTime": "13:00"
+      },
+      {
+        "date": "2027-01-20",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      },
+      {
+        "date": "2027-01-26",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      }
+    ]
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "tauranga-library-snake-fidget-2027",
+    "title": "3D printing: snake fidget toy",
+    "date": "2027-01-08",
+    "region": "tauranga",
+    "venue": "Hawaiiki Creation Station, Tauranga Library, 95 Willow Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free session; optional $2 print",
+    "priceTier": "Free",
+    "url": "https://events.humanitix.com/3d-printing-for-kids-snake-fidget-ages-8-12",
+    "description": "Design a snake fidget toy. Basic computer skills needed. Booking essential; adult must remain in the library.",
+    "family": "Ages 8-12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "12:00",
+    "endTime": "13:00",
+    "occurrences": [
+      {
+        "date": "2027-01-08",
+        "startTime": "12:00",
+        "endTime": "13:00"
+      },
+      {
+        "date": "2027-01-13",
+        "startTime": "11:00",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      },
+      {
+        "date": "2027-01-27",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      }
+    ]
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "tauranga-library-foil-stickers-badges-2027",
+    "title": "Make foil stickers and badges",
+    "date": "2027-01-09",
+    "region": "tauranga",
+    "venue": "Hawaiiki Creation Station, Tauranga Library, 95 Willow Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "$3",
+    "priceTier": "$",
+    "url": "https://events.humanitix.com/foil-stickers-and-badges-ages-5-9",
+    "description": "Make shiny stickers and badges. Book a place; adult stays in the library.",
+    "family": "Ages 5-9",
+    "pick": false,
+    "indoor": true,
+    "startTime": "14:00",
+    "endTime": "15:00",
+    "occurrences": [
+      {
+        "date": "2027-01-09",
+        "startTime": "14:00",
+        "endTime": "15:00"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      },
+      {
+        "date": "2027-01-15",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      },
+      {
+        "date": "2027-01-29",
+        "startTime": "11:00",
+        "endTime": "12:00"
+      }
+    ]
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "tauranga-memorial-park-miniature-railway-2027",
+    "title": "Memorial Park Miniature Railway",
+    "date": "2027-01-10",
+    "region": "tauranga",
+    "venue": "Memorial Park, 53 Eleventh Avenue (behind QE2 Hall)",
+    "category": "festivals",
+    "type": "outdoor",
+    "cost": "$3 per ride; under 2 free; $25 for 12 rides",
+    "priceTier": "$",
+    "url": "https://www.tmmec.org.nz/",
+    "description": "Ride the miniature trains. Closed 3 January; first January run is the 10th. Lunch break 12:30-1 pm; last tickets 10 minutes before closing. Weather dependent.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "10:00",
+    "endTime": "14:45",
+    "occurrences": [
+      "2027-01-10",
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31"
+    ]
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "cave-papamoa-sunday-flow-and-go-2027",
+    "title": "Sunday Flow and Go VR",
+    "date": "2027-01-03",
+    "region": "papamoa",
+    "venue": "The Cave Pāpāmoa, Unit 7, 16 Ashley Place",
+    "category": "sports",
+    "type": "kids",
+    "cost": "$10-$75 depending on experience",
+    "priceTier": "$",
+    "url": "https://www.whatsontauranga.co.nz/event-details/tctl/24198_eventdetails/event/7aae580c-59de-4bdc-b651-52d510e4242f",
+    "description": "Choose a virtual reality experience; check age-appropriate games and book ahead. Guardian must stay onsite for children aged 8-12.",
+    "family": "Ages 8+",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "18:00",
+    "occurrences": [
+      "2027-01-03",
+      "2027-01-10",
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31"
+    ]
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "niko-author-celebration-tauranga-2027-02-13",
+    "title": "Niko’s New Journey author celebration",
+    "date": "2027-02-13",
+    "region": "tauranga",
+    "venue": "Tauranga Library, 95 Willow Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://events.humanitix.com/nikos-new-journey",
+    "description": "Meet the author, enjoy storytime, colouring and a snack. Optional book purchase; booking required.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "11:00",
+    "endTime": "12:00"
   }
 ]
