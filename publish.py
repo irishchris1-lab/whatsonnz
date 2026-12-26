@@ -1,15 +1,27 @@
 """Publish static national editions using the Wellington guide compiler."""
 import importlib.util, json, re, shutil, tempfile
 from pathlib import Path
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 from build import HERE
 
-PICKS = {
+PICKS_BY_WEEK = {
+ '2026-12-21': {
     'auckland': ['motat-summer-holiday-2026','rodney-play-passport-2026','auckland-smash-northern-brave-2026'],
     'christchurch': ['air-force-museum-summer-trail-2026','still-life-studio-2026','riccarton-market-summer-2026'],
     'tauranga': ['tauranga-summer-carnival-2026','surfbreaker-triathlon-2026','papamoa-community-market-summer-2026']
+ },
+ '2026-12-28': {
+    'auckland': ['march-triceratops-auckland-museum-2026','glenbrook-steam-train-summer-2026','rodney-play-passport-2026'],
+    'christchurch': ['christchurch-nye-kids-countdown-2026','air-force-museum-summer-trail-2026','riccarton-market-summer-2026'],
+    'tauranga': ['new-world-summer-festival-2027','tauranga-summer-carnival-2026','papamoa-community-market-summer-2026']
+ }
 }
 
 def publish(root,out,cities):
+    today = datetime.now(ZoneInfo('Pacific/Auckland')).date()
+    week = (today - timedelta(days=today.weekday())).isoformat()
+    picks = PICKS_BY_WEEK.get(week, {})
     spec=importlib.util.spec_from_file_location('compiler',root/'scripts/build-guides.py')
     compiler=importlib.util.module_from_spec(spec)
     spec.loader.exec_module(compiler)
@@ -62,11 +74,12 @@ def publish(root,out,cities):
                 urls.append(url)
         shutil.copy(HERE/'artwork'/(key+'-outing.svg'),dest/'outing.svg')
         records=json.loads((HERE/'events'/(key+'.json')).read_text())
+        assert set(picks.get(key, [])).issubset({e['publicId'] for e in records})
         for event in records:
             assert event['edition']==key and event['region'] in city['areas']
-            if event['publicId'] in PICKS[key]:
+            if event['publicId'] in picks.get(key, []):
                 # Preserve credited event artwork. No generic illustrations on event cards.
-                event.update(pick=True,pickWeek='2026-12-21')
+                event.update(pick=True,pickWeek=week)
         shutil.copy(HERE/'artwork'/(key+'.svg'), dest/'guide.svg')
         (dest/'js/events-data.js').write_text('const STATIC_EVENTS = '+json.dumps(records,ensure_ascii=False)+';\n')
     (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+host+'/sitemap.xml\n')
