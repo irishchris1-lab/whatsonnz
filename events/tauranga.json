@@ -1438,7 +1438,13 @@
       "2026-12-27",
       "2027-01-03",
       "2027-01-10",
-      "2027-01-17"
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31",
+      "2027-02-07",
+      "2027-02-14",
+      "2027-02-21",
+      "2027-02-28"
     ],
     "img": "https://www.papamoacommunitymarket.co.nz/wp-content/uploads/welcome-stalls.jpg",
     "imgAlt": "Visitors browsing the outdoor stalls at Pāpāmoa Community Market",
@@ -2208,5 +2214,43 @@
     "indoor": false,
     "startTime": "06:30",
     "endTime": "17:00"
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "rimufest-student-showcase-2027",
+    "title": "RimuFest Student Showcase Concert",
+    "date": "2027-01-13",
+    "region": "tauranga",
+    "venue": "Baycourt X Space, 38 Durham Street",
+    "category": "music",
+    "type": "music",
+    "cost": "Pay what you can (koha)",
+    "priceTier": "Free",
+    "url": "https://baycourt.tauranga.govt.nz/whats-on/event-details/tctl/29740_eventdetails/event/f576da90-6a28-4272-8e6d-471eed537706",
+    "description": "Hear young musicians aged 7-18 perform orchestral and chamber music in a relaxed concert designed for younger listeners as well as adults. General admission; book through Baycourt. Approximate finish.",
+    "family": "Family",
+    "indoor": true,
+    "pick": false,
+    "startTime": "13:00",
+    "endTime": "14:30"
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "kia-kaha-te-panui-summer-reading-2026",
+    "title": "Kia Kaha te Pānui - Summer Reading Challenge",
+    "date": "2026-12-14",
+    "region": "tauranga",
+    "venue": "Tauranga, Greerton and Pāpāmoa libraries",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://www.library.tauranga.govt.nz/whats-on/holiday-programmes",
+    "description": "Pick up a reading booklet and register during library hours. Read or listen to books, submit reviews or chat with staff, and earn rewards. Continue at home between visits; check public holiday hours and scheduled reading check-ins.",
+    "family": "Family",
+    "indoor": true,
+    "pick": false,
+    "scheduleType": "ongoing",
+    "endDate": "2027-01-21"
   }
 ]

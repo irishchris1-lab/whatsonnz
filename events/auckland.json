@@ -2577,5 +2577,196 @@
       "2027-01-30",
       "2027-01-31"
     ]
+  },
+  {
+    "edition": "auckland",
+    "publicId": "minecraft-silent-disco-flat-bush-2027",
+    "title": "Minecraft Silent Disco Adventure",
+    "date": "2027-01-12",
+    "region": "east",
+    "venue": "Flat Bush Library, 5 William Ralph Road, Ormiston",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; limited to 20 per session",
+    "priceTier": "Free",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2027/01/free-silent-disco-kids-adventure-minecraft/",
+    "description": "Follow a headphone-led Minecraft adventure with themed games, dancing and a clue hunt. Headphones provided. Two 30-minute sessions at 2 pm and 3 pm. Check with the library about spaces.",
+    "family": "Ages 5+",
+    "indoor": true,
+    "pick": false,
+    "startTime": "14:00",
+    "endTime": "15:30",
+    "occurrences": [
+      {
+        "date": "2027-01-12",
+        "startTime": "14:00",
+        "endTime": "14:30"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "15:00",
+        "endTime": "15:30"
+      }
+    ]
+  },
+  {
+    "edition": "auckland",
+    "publicId": "gruffalo-staged-reading-2027",
+    "title": "The Gruffalo - Staged Reading",
+    "date": "2027-01-16",
+    "region": "central",
+    "venue": "Mt Albert Library, 84 St Lukes Road, Sandringham",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; no booking",
+    "priceTier": "Free",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2027/01/the-gruffalo-a-staged-reading/",
+    "description": "Watch The Garage Band Theatre bring the much-loved picture book to life in a library performance. All ages welcome.",
+    "family": "Family",
+    "indoor": true,
+    "pick": false,
+    "startTime": "14:00",
+    "endTime": "15:00"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "olympic-park-summer-fun-2027",
+    "title": "Summer Fun in the Park",
+    "date": "2027-01-23",
+    "region": "west",
+    "venue": "Te Kōtuitanga / Olympic Park playground, 77-83 Wolverton Street, Blockhouse Bay",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free; optional registration",
+    "priceTier": "Free",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2027/01/summer-fun-in-the-park-2027/",
+    "description": "Magic show, storytime, giant games, smoothie bike, free sausage sizzle, clay play, messy play, brass band and kids yoga. Bring a mat, sun protection and water. No on-site parking; wet-weather alternative is New Lynn Community Centre.",
+    "family": "Family",
+    "indoor": false,
+    "pick": false,
+    "startTime": "10:00",
+    "endTime": "12:30",
+    "bookingUrl": "https://events.humanitix.com/summer-fun-in-the-park-2027"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "pokemon-day-mt-albert-2027",
+    "title": "Pokémon Day at Mt Albert Library",
+    "date": "2027-01-23",
+    "region": "central",
+    "venue": "Mt Albert Library, 84 St Lukes Road, Sandringham",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free; no booking",
+    "priceTier": "Free",
+    "url": "https://ourauckland.aucklandcouncil.govt.nz/events/2027/01/pokemon-day/",
+    "description": "Pokémon-themed quiz, craft and card trading station. Bring the family; all ages welcome.",
+    "family": "Family",
+    "indoor": true,
+    "pick": false,
+    "startTime": "10:00",
+    "endTime": "12:00"
+  },
+  {
+    "edition": "auckland",
+    "publicId": "free-kayaking-milford-beach-12-jan-2027",
+    "title": "Free Kayaking - Milford Reserve",
+    "date": "2027-01-12",
+    "region": "north-shore",
+    "venue": "Milford Reserve",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Free; booking essential",
+    "priceTier": "Free",
+    "url": "https://events.humanitix.com/free-kayaking-milford-beach-12-jan-2027",
+    "description": "Try a 30-minute beginner kayaking lesson with Auckland Council instructors. All equipment and lifejackets provided. Ages 7+ may paddle independently; under 7s need an adult in a double kayak (limited places). Book a session in advance; weather dependent. Wear water-safe footwear and bring a towel.",
+    "family": "Families; under 7 with adult",
+    "indoor": false,
+    "pick": false,
+    "startTime": "10:00",
+    "endTime": "14:10",
+    "occurrences": [
+      {
+        "date": "2027-01-12",
+        "startTime": "10:00",
+        "endTime": "10:30"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "10:40",
+        "endTime": "11:10"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "11:20",
+        "endTime": "11:50"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "12:00",
+        "endTime": "12:30"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "13:00",
+        "endTime": "13:30"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "13:40",
+        "endTime": "14:10"
+      }
+    ]
+  },
+  {
+    "edition": "auckland",
+    "publicId": "free-kayaking-little-bucklands-beach-19-jan-2027",
+    "title": "Free Kayaking - Little Bucklands Beach",
+    "date": "2027-01-19",
+    "region": "east",
+    "venue": "Little Bucklands Beach, The Parade",
+    "category": "sports",
+    "type": "outdoor",
+    "cost": "Free; booking essential",
+    "priceTier": "Free",
+    "url": "https://events.humanitix.com/free-kayaking-little-bucklands-beach-19-jan-2027",
+    "description": "Try a 30-minute beginner kayaking lesson with Auckland Council instructors. All equipment and lifejackets provided. Ages 7+ may paddle independently; under 7s need an adult in a double kayak (limited places). Book a session in advance; weather dependent. Wear water-safe footwear and bring a towel.",
+    "family": "Families; under 7 with adult",
+    "indoor": false,
+    "pick": false,
+    "startTime": "14:30",
+    "endTime": "18:40",
+    "occurrences": [
+      {
+        "date": "2027-01-19",
+        "startTime": "14:30",
+        "endTime": "15:00"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "15:10",
+        "endTime": "15:40"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "15:50",
+        "endTime": "16:20"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "16:50",
+        "endTime": "17:20"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "17:30",
+        "endTime": "18:00"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "18:10",
+        "endTime": "18:40"
+      }
+    ]
   }
 ]
