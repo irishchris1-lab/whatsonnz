@@ -55,7 +55,7 @@
     "cost": "Free entry; ride Super Pass $49, under 1.1 m $29; coupons also available",
     "priceTier": "Free",
     "url": "https://mahonsamusements.co.nz/tauranga-summer-carnival-2026/",
-    "description": "Evening rides, fairground games and food stalls. Super Pass valid 6-9:30 pm, ride restrictions apply and Turbo Boost, food and games excluded. Individual rides take 4-7 coupons. Weather dependent; check organiser.",
+    "description": "Evening rides, fairground games and food stalls. Super Pass valid 6-9:30 pm, ride restrictions apply and Turbo Boost, food and games excluded. Individual rides take 4-7 coupons. Weather dependent; check organiser. Organiser’s upcoming-events calendar lists the final night as 7 January.",
     "family": "Family",
     "pick": false,
     "occurrences": [
@@ -70,13 +70,15 @@
       "2027-01-03",
       "2027-01-04",
       "2027-01-05",
-      "2027-01-06"
+      "2027-01-06",
+      "2027-01-07"
     ],
     "img": "https://mahonsamusements.co.nz/wp-content/uploads/elementor/thumbs/Evening-Carousel-rcow0xzhu5dy0li2mqanmdigz7p93wps0i6xforurs.jpg",
     "imgAlt": "Illuminated fairground carousel at night",
     "imgCredit": "Promotional photo: Mahons Amusements (organiser)",
     "imgSource": "https://mahonsamusements.co.nz/tauranga-summer-carnival-2026/",
-    "imgFit": "contain"
+    "imgFit": "contain",
+    "endDate": "2027-01-07"
   },
   {
     "edition": "tauranga",
@@ -143,14 +145,13 @@
     "date": "2026-12-30",
     "region": "mount-maunganui",
     "startTime": "14:30",
-    "endTime": "17:00",
     "venue": "Shark Alley, Mount Maunganui",
     "category": "festivals",
     "type": "outdoor",
     "cost": "Free; optional donation to surf life saving club",
     "priceTier": "Free",
-    "url": "https://www.whatsontauranga.co.nz/event-details/tctl/24198_eventdetails/event/f20c0dff-4248-4f1c-b526-6ea047f636ab",
-    "description": "Bring buckets, spades and imagination for a beach sandcastle contest. All ages and skill levels; registration opens 2 pm. Bring water and sun protection.",
+    "url": "https://sandcastles.co.nz/",
+    "description": "Registration opens 2 pm; competition starts 2:30 pm. Free frozen treat for each participant, teams up to six, all ages. Bring sand tools, water and sun protection; natural materials only, no dogs. Bad weather may cancel the event - check the organiser website before heading out.",
     "family": "Family",
     "pick": false
   },
@@ -314,7 +315,13 @@
     "url": "https://www.thelittlebigmarkets.co.nz/summerdates",
     "description": "Browse local makers and street-food stalls and enjoy a relaxed outdoor market. Check organiser updates before leaving.",
     "family": "Family",
-    "pick": false
+    "pick": false,
+    "occurrences": [
+      "2027-01-09",
+      "2027-02-13",
+      "2027-03-13",
+      "2027-04-10"
+    ]
   },
   {
     "edition": "tauranga",
@@ -332,7 +339,13 @@
     "url": "https://www.thelittlebigmarkets.co.nz/summerdates",
     "description": "Browse local makers and street-food stalls and enjoy a relaxed outdoor market. Check organiser updates before leaving.",
     "family": "Family",
-    "pick": false
+    "pick": false,
+    "occurrences": [
+      "2027-01-10",
+      "2027-02-14",
+      "2027-03-14",
+      "2027-04-11"
+    ]
   },
   {
     "edition": "tauranga",
@@ -350,7 +363,12 @@
     "url": "https://www.thelittlebigmarkets.co.nz/summerdates",
     "description": "Browse local makers and street-food stalls and enjoy a relaxed outdoor market. Check organiser updates before leaving.",
     "family": "Family",
-    "pick": false
+    "pick": false,
+    "occurrences": [
+      "2027-01-16",
+      "2027-02-27",
+      "2027-04-17"
+    ]
   },
   {
     "edition": "tauranga",
@@ -368,7 +386,16 @@
     "url": "https://www.thelittlebigmarkets.co.nz/summerdates",
     "description": "Browse local makers and street-food stalls and enjoy a relaxed outdoor market. Check organiser updates before leaving.",
     "family": "Family",
-    "pick": false
+    "pick": false,
+    "occurrences": [
+      "2027-01-30",
+      "2027-02-06",
+      "2027-02-20",
+      "2027-03-06",
+      "2027-03-27",
+      "2027-04-03",
+      "2027-04-24"
+    ]
   },
   {
     "edition": "tauranga",
@@ -479,7 +506,7 @@
     "cost": "Free spectator entry and competition; ages 8+ to compete",
     "priceTier": "Free",
     "url": "https://www.whatsontauranga.co.nz/event-details/tctl/24198_eventdetails/event/9e8d16d5-b73e-4f52-aad4-5ba5db1f5d63",
-    "description": "Watch the manu jumping competition and enjoy music and waterfront entertainment. Competitors aged 8+ register in advance via official event page; rain/tide postponement 17 Jan.",
+    "description": "Watch the manu jumping competition and enjoy music and waterfront entertainment. Competitors aged 8+ register in advance via official event page; rain/tide postponement 17 Jan. Free sausage sizzle, photo booth, spot prizes, hair braiding and music are planned.",
     "family": "Family",
     "pick": false
   },
@@ -519,7 +546,7 @@
     "cost": "Free entry",
     "priceTier": "Free",
     "url": "https://www.downtowntauranga.co.nz/promotions/international-buskers-day-out",
-    "description": "Watch street performers, comedy, circus and magic across two city-centre venues, with roving acts throughout the day. Wet weather date 24 January.",
+    "description": "Watch street performers, comedy, circus and magic across two city-centre venues, with roving acts throughout the day. Wet weather date 24 January. Free council-operated weekend parking; accessible toilets at Grey Street car park and Herries Park.",
     "family": "Family",
     "pick": false
   },
@@ -2246,11 +2273,62 @@
     "cost": "Free",
     "priceTier": "Free",
     "url": "https://www.library.tauranga.govt.nz/whats-on/holiday-programmes",
-    "description": "Pick up a reading booklet and register during library hours. Read or listen to books, submit reviews or chat with staff, and earn rewards. Continue at home between visits; check public holiday hours and scheduled reading check-ins.",
+    "description": "Pick up a reading booklet and register during library hours. Read or listen to books, submit reviews or chat with staff, and earn rewards. Continue at home between visits; check public holiday hours and scheduled reading check-ins. Libraries close for the New Year public holidays; continue reading at home.",
     "family": "Family",
     "indoor": true,
     "pick": false,
     "scheduleType": "ongoing",
     "endDate": "2027-01-21"
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "mclaren-falls-summer-scavenger-hunt-2026",
+    "title": "McLaren Falls Park Summer Scavenger Hunt & StoryWalk",
+    "date": "2026-12-30",
+    "region": "tauranga",
+    "venue": "McLaren Falls Park, Lower Kaimai, south-west of Tauranga",
+    "category": "workshops",
+    "type": "outdoor",
+    "cost": "Free self-guided activities",
+    "priceTier": "Free",
+    "url": "https://www.tauranga.govt.nz/parks-and-recreation/parks/mclaren-falls-park",
+    "description": "Explore the park with a free summer scavenger sheet (download or collect from the Visitor Centre). Follow the permanent bilingual forest StoryWalk starting at the Waterfall Track car park. Park summer hours 7:30 am-7:30 pm; listing covers summer. Ponga Grove Track closed; Lakeside Track diversion in place. Stay on paths near water, check weather and park notices; no dogs.",
+    "family": "Family",
+    "indoor": false,
+    "pick": false,
+    "startTime": "07:30",
+    "endTime": "19:30",
+    "scheduleType": "ongoing",
+    "endDate": "2027-02-28",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Marshalls_Falls.jpg/960px-Marshalls_Falls.jpg",
+    "imgAlt": "Marshalls Falls in McLaren Falls Park, photographed in 2020",
+    "imgCredit": "Park photo: Kesara Rathnayake / Wikimedia Commons, CC BY-SA 2.0 (resized)",
+    "imgSource": "https://commons.wikimedia.org/wiki/File:Marshalls_Falls.jpg",
+    "imgLicense": "CC BY-SA 2.0",
+    "imgLicenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "imgFit": "contain"
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "young-stars-tauranga-summer-2027",
+    "title": "Young Stars Summer Musical Theatre Workshop",
+    "date": "2027-01-06",
+    "region": "tauranga",
+    "venue": "16th Ave Theatre, 164 Sixteenth Avenue, Tauranga South",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "$129 + $3.23 fee per child for both days; two children $210 + fee",
+    "priceTier": "$$",
+    "url": "https://www.creativestageworks.co.nz/event-details/tauranga-young-stars-summer-tour-2027",
+    "description": "Two days of singing, dancing and acting for ages 6–18, 8 am-4 pm each day. Registration covers both days. Family showcase on 7 January at 5:30 pm; audience tickets separate. Book directly with organiser.",
+    "family": "Ages 6-18",
+    "indoor": true,
+    "pick": false,
+    "startTime": "08:00",
+    "endTime": "16:00",
+    "occurrences": [
+      "2027-01-06",
+      "2027-01-07"
+    ]
   }
 ]

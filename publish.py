@@ -14,7 +14,7 @@ PICKS_BY_WEEK = {
  '2026-12-28': {
     'auckland': ['march-triceratops-auckland-museum-2026','glenbrook-steam-train-summer-2026','rodney-play-passport-2026'],
     'christchurch': ['christchurch-nye-kids-countdown-2026','air-force-museum-summer-trail-2026','riccarton-market-summer-2026'],
-    'tauranga': ['new-world-summer-festival-2027','tauranga-summer-carnival-2026','papamoa-community-market-summer-2026']
+    'tauranga': ['tauranga-summer-carnival-2026','mclaren-falls-summer-scavenger-hunt-2026','papamoa-community-market-summer-2026']
  }
 }
 
