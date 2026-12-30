@@ -203,7 +203,13 @@
     "indoor": false,
     "startTime": "12:00",
     "endTime": "16:00",
-    "priceTier": "Free"
+    "priceTier": "Free",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kite_flying_day._%2819143772861%29.jpg/960px-Kite_flying_day._%2819143772861%29.jpg",
+    "imgAlt": "Giant colourful kites at New Brighton Kite Day in January 2015 (archive photo)",
+    "imgCredit": "Photo: Bernard Spragg NZ, Wikimedia Commons, CC0 (resized)",
+    "imgSource": "https://commons.wikimedia.org/wiki/File:Kite_flying_day._(19143772861).jpg",
+    "imgLicense": "CC0",
+    "imgLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "edition": "christchurch",
@@ -2374,5 +2380,78 @@
     "pick": false,
     "scheduleType": "ongoing",
     "endDate": "2027-01-31"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "teddy-bear-sleepover-bishopdale-2027",
+    "title": "Teddy Bear Sleepover at Bishopdale Library",
+    "date": "2027-01-18",
+    "region": "north",
+    "venue": "Ōrauwhata Bishopdale Library, 13 Bishopdale Court",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6ae3cb6bde300e00451ddf82",
+    "description": "Bring a favourite teddy for an overnight library adventure. Drop off the teddy on Monday 9 am-5 pm, then return on Tuesday 2:30-3 pm for pickup and storytime. Children with an adult.",
+    "family": "Ages 3-10",
+    "pick": false,
+    "indoor": true,
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "occurrences": [
+      {
+        "date": "2027-01-18",
+        "startTime": "09:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "14:30",
+        "endTime": "15:00"
+      }
+    ],
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "tech-time-play-turanga-january-2027",
+    "title": "Tech Time Play at Tūranga",
+    "date": "2027-01-21",
+    "region": "central",
+    "venue": "Tūranga, Hapori Community level 1, 60 Cathedral Square",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6b1b4530bc2a2300335669cc",
+    "description": "Drop in for hands-on digital play. Activities vary and may include coding, robots or other interactive technology. Sessions 21, 26 and 27 January, 2:30-4:30 pm.",
+    "family": "Ages 5+",
+    "pick": false,
+    "indoor": true,
+    "startTime": "14:30",
+    "endTime": "16:30",
+    "occurrences": [
+      "2027-01-21",
+      "2027-01-26",
+      "2027-01-27"
+    ],
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "snow-fairy-christchurch-2027",
+    "title": "The Snow Fairy",
+    "date": "2027-01-22",
+    "region": "central",
+    "venue": "James Hay Theatre, Christchurch Town Hall, 86 Kilmore Street",
+    "category": "festivals",
+    "type": "culture",
+    "cost": "Price TBC; ticketing fees apply",
+    "url": "https://venuesotautahi.co.nz/whats-on/snow-fairy",
+    "description": "Family stage show about a snow fairy. Check ticket availability and age guidance with the venue before booking.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "11:00",
+    "priceUnknown": true
   }
 ]
