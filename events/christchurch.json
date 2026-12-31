@@ -2453,5 +2453,70 @@
     "indoor": true,
     "startTime": "11:00",
     "priceUnknown": true
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "buskers-family-gala-2027",
+    "title": "World Buskers Festival: Family Gala",
+    "date": "2027-01-31",
+    "region": "central",
+    "venue": "Isaac Theatre Royal, 145 Gloucester Street, Christchurch",
+    "category": "festivals",
+    "type": "culture",
+    "cost": "Adult $41.50; child $31.50; family (2 adults, 2 children) $136; booking fees may apply",
+    "url": "https://isaactheatreroyal.co.nz/event-world-buskers-festival-family-gala-isaac-theatre-royal",
+    "description": "A mixture of comedy, circus tricks and live performers from the festival in one all-ages show. Doors open 2 pm; book tickets.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": true,
+    "startTime": "15:00",
+    "priceTier": "$$"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "fijian-flying-circus-2027",
+    "title": "Fijian Flying Circus",
+    "date": "2027-01-30",
+    "region": "central",
+    "venue": "Isaac Theatre Royal, 145 Gloucester Street, Christchurch",
+    "category": "festivals",
+    "type": "culture",
+    "cost": "From $46.50 to $62; booking fees may apply",
+    "url": "https://www.worldbuskersfestival.co.nz/performance/fijian-flying-circus/",
+    "description": "VOU Dance Fiji combines Fijian stories, aerial and floor acrobatics, dance and live rhythms. Two shows listed by the festival, at 2 pm and 7:30 pm.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": true,
+    "startTime": "14:00",
+    "priceTier": "$$",
+    "occurrences": [
+      {
+        "date": "2027-01-30",
+        "startTime": "14:00"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "19:30"
+      }
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "junk-band-jam-workshop-2027",
+    "title": "Junk Band Jam workshop",
+    "date": "2027-01-27",
+    "region": "central",
+    "venue": "Altiora canopy, The Arts Centre, 25 Hereford Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Child ticket price TBC; accompanying adults free",
+    "url": "https://www.worldbuskersfestival.co.nz/performance/junk-band-jam-workshop/",
+    "description": "Make and decorate a musical instrument from everyday materials to take home. Ticketed workshop outside under the canopy; caregivers must supervise.",
+    "family": "Children with adult",
+    "pick": false,
+    "indoor": false,
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "priceUnknown": true
   }
 ]

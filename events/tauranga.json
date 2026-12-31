@@ -2383,5 +2383,76 @@
       "2027-03-28"
     ],
     "priceTier": "$"
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "laser-cut-bamboo-bookmark-2027",
+    "title": "Laser cutting: bamboo bookmark",
+    "date": "2027-01-08",
+    "region": "tauranga",
+    "venue": "Hawaiiki Creation Station, Te Ao Mārama Tauranga Library, 95 Willow Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "$1 payable on the day; booking essential",
+    "url": "https://library.tauranga.govt.nz/whats-on/event-details/tctl/30913_eventdetails/event/9bfecc8f-e09b-4b2e-9879-0e4955ea291b",
+    "description": "Design and make a bamboo bookmark using a laser cutter with staff guidance. Basic mouse skills required. Adults stay in the library and assist children who cannot read independently.",
+    "family": "Ages 8–12",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "priceTier": "$",
+    "occurrences": [
+      {
+        "date": "2027-01-08",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      },
+      {
+        "date": "2027-01-14",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      },
+      {
+        "date": "2027-01-16",
+        "startTime": "14:00",
+        "endTime": "15:00"
+      },
+      {
+        "date": "2027-01-22",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      },
+      {
+        "date": "2027-01-28",
+        "startTime": "10:00",
+        "endTime": "11:00"
+      }
+    ]
+  },
+  {
+    "edition": "tauranga",
+    "publicId": "cave-papamoa-race-club-2027",
+    "title": "Race Club Thursdays at The Cave",
+    "date": "2027-01-07",
+    "region": "papamoa",
+    "venue": "The Cave Pāpāmoa, 16 Ashley Place",
+    "category": "sports",
+    "type": "kids",
+    "cost": "$10–$75 across activities; fees may apply",
+    "url": "https://www.whatsontauranga.co.nz/event-details/tctl/24198_eventdetails/event/7ea0be17-9474-43c8-b393-5c65616b8d52",
+    "description": "Try sim racing with a minimum height of 150 cm. VR is also available for ages 8+, and ages 8–12 need a caregiver on site. Game age ratings apply. No fixed sessions; book during opening hours. Check activity-specific prices.",
+    "family": "Sim racing 150 cm+; VR ages 8+",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:00",
+    "endTime": "20:00",
+    "priceTier": "$$",
+    "occurrences": [
+      "2027-01-07",
+      "2027-01-14",
+      "2027-01-21",
+      "2027-01-28"
+    ]
   }
 ]
