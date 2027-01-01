@@ -2416,20 +2416,22 @@
     "edition": "christchurch",
     "publicId": "tech-time-play-turanga-january-2027",
     "title": "Tech Time Play at Tūranga",
-    "date": "2027-01-21",
+    "date": "2027-01-18",
     "region": "central",
     "venue": "Tūranga, Hapori Community level 1, 60 Cathedral Square",
     "category": "workshops",
     "type": "kids",
     "cost": "Free",
-    "url": "https://christchurch.bibliocommons.com/v2/events/6b1b4530bc2a2300335669cc",
-    "description": "Drop in for hands-on digital play. Activities vary and may include coding, robots or other interactive technology. Sessions 21, 26 and 27 January, 2:30-4:30 pm.",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6b1b4530bc2a2300335669c6",
+    "description": "Drop in for hands-on digital play. Activities vary and may include coding, robots or other interactive technology. Sessions 18, 20, 21, 26 and 27 January, 2:30–4:30 pm.",
     "family": "Ages 5+",
     "pick": false,
     "indoor": true,
     "startTime": "14:30",
     "endTime": "16:30",
     "occurrences": [
+      "2027-01-18",
+      "2027-01-20",
       "2027-01-21",
       "2027-01-26",
       "2027-01-27"
@@ -2518,5 +2520,106 @@
     "startTime": "10:00",
     "endTime": "11:00",
     "priceUnknown": true
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "seekers-makete-2027",
+    "title": "The Seekers Mākete",
+    "date": "2027-01-09",
+    "region": "central",
+    "venue": "Market Square, The Arts Centre, Worcester Boulevard, central Christchurch",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free entry; stalls and food extra",
+    "url": "https://www.artscentre.org.nz/whats-on/the-seekers-makete",
+    "description": "Browse a Saturday market with local artisan stalls, food and live music in the Arts Centre courtyard.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": false,
+    "priceTier": "Free",
+    "startTime": "10:00",
+    "endTime": "15:00",
+    "occurrences": [
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "cubbin-up-and-away-march-2027",
+    "title": "Cubbin Theatre: Up and Away",
+    "date": "2027-03-10",
+    "region": "central",
+    "venue": "Cloisters Studio, The Arts Centre, Worcester Boulevard, central Christchurch",
+    "category": "exhibitions",
+    "type": "kids",
+    "cost": "$32.20 baby and caregiver; additional adult observer $20.70",
+    "url": "https://www.artscentre.org.nz/whats-on/up-and-away-autumn",
+    "description": "A small open-sided tent, sensory play and live performance created for pre-walking babies and their caregivers. Book a session at 10 am or 11 am; an additional 1 pm session runs Saturday 13 March. Each session lasts 40 minutes.",
+    "family": "Pre-walking babies with caregiver",
+    "pick": false,
+    "indoor": true,
+    "priceTier": "$$",
+    "startTime": "10:00",
+    "endTime": "10:40",
+    "occurrences": [
+      {
+        "date": "2027-03-10",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-10",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      },
+      {
+        "date": "2027-03-11",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-11",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      },
+      {
+        "date": "2027-03-12",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-12",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      },
+      {
+        "date": "2027-03-13",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-13",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      },
+      {
+        "date": "2027-03-13",
+        "startTime": "13:00",
+        "endTime": "13:40"
+      },
+      {
+        "date": "2027-03-14",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-14",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      }
+    ]
   }
 ]
