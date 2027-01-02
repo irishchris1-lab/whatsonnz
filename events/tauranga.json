@@ -1790,8 +1790,7 @@
     "family": "All ages",
     "startTime": "10:00",
     "endTime": "15:00",
-    "cost": "Entry price TBC; artworks available to purchase",
-    "priceUnknown": true,
+    "cost": "Free entry (Creative Bay of Plenty listing); artworks available to purchase",
     "url": "https://www.theincubator.co.nz/event-details/mind-the-gap-summer-art-show",
     "description": "Browse original works by six local resident artists in the Historic Village. Closed Christmas Day and New Year's Day.",
     "img": "https://static.wixstatic.com/media/280907_44e5a796cacf45929b1a866a2e6e8c70~mv2.png",
@@ -1799,7 +1798,8 @@
     "imgCredit": "Event poster: The Incubator Creative Hub",
     "imgSource": "https://www.theincubator.co.nz/event-details/mind-the-gap-summer-art-show",
     "imgFit": "contain",
-    "pick": false
+    "pick": false,
+    "priceTier": "Free"
   },
   {
     "edition": "tauranga",

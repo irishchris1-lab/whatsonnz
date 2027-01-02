@@ -457,15 +457,14 @@
     "venue": "Canterbury Agricultural Park, Christchurch",
     "category": "sports",
     "type": "outdoor",
-    "cost": "Price TBC; spectators free",
+    "cost": "Standard prices: $45 adult (16+), $35 child (5–15), $10 Little Ninja Dojo (ages 1–5); free spectators; check fees and session availability",
     "url": "https://www.theninjarun.co.nz/events/the-ninja-run-christchurch",
-    "description": "Inflatable obstacle course for ages 5+. Children 5-7 need a ticketed supervisor aged 16+; minimum height 1.2 m. Final day closes 4 pm (last entry 3 pm).",
-    "family": "Ages 5+, minimum height 1.2 m",
+    "description": "Bounce through the outdoor inflatable obstacle course (main course ages 5+, minimum height 1.2 m; ages 5–7 must be accompanied by a full-ticket holder aged 16+). The Little Ninja Dojo offers one hour of supervised play for ages 1–5: advance booking recommended. Main course 9 am–5 pm 9–16 January; 9 am–4 pm on 17 January, last entry 3 pm. No cash on site; severe weather can pause or reschedule sessions.",
+    "family": "Dojo ages 1–5; main course ages 5+, min 1.2 m",
     "pick": false,
     "indoor": false,
     "startTime": "09:00",
-    "endTime": "19:00",
-    "priceUnknown": true,
+    "endTime": "17:00",
     "occurrences": [
       "2027-01-09",
       "2027-01-10",
@@ -485,7 +484,8 @@
     "imgAlt": "Children attempting a large purple and pink inflatable obstacle at a previous Ninja Run",
     "imgCredit": "Promotional photo: The Ninja Run (organiser)",
     "imgSource": "https://www.theninjarun.co.nz/events/the-ninja-run-christchurch",
-    "imgFit": "contain"
+    "imgFit": "contain",
+    "priceTier": "$"
   },
   {
     "edition": "christchurch",

@@ -15,6 +15,11 @@ PICKS_BY_WEEK = {
     'auckland': ['march-triceratops-auckland-museum-2026','glenbrook-steam-train-summer-2026','rodney-play-passport-2026'],
     'christchurch': ['christchurch-nye-kids-countdown-2026','air-force-museum-summer-trail-2026','riccarton-market-summer-2026'],
     'tauranga': ['tauranga-summer-carnival-2026','mclaren-falls-summer-scavenger-hunt-2026','papamoa-community-market-summer-2026']
+ },
+ '2027-01-04': {
+    'auckland': ['motat-summer-holiday-2026','rodney-play-passport-2026','march-triceratops-auckland-museum-2026'],
+    'christchurch': ['ninja-run-christchurch-2027','air-force-museum-summer-trail-2026','riccarton-market-summer-2026'],
+    'tauranga': ['mind-the-gap-incubator-2026','papamoa-community-market-summer-2026','mclaren-falls-summer-scavenger-hunt-2026']
  }
 }
 
