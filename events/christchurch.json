@@ -1870,7 +1870,7 @@
   {
     "edition": "christchurch",
     "publicId": "summer-pool-party-jellie-park-2027",
-    "title": "Summer Pool Party - Jellie Park Recreation and Sport Centre",
+    "title": "Jellie Park Summer Pool Party - date unconfirmed",
     "date": "2027-01-16",
     "region": "west",
     "venue": "Jellie Park Recreation and Sport Centre",
@@ -1879,12 +1879,13 @@
     "cost": "$7.20 adult; $4.10 child under 16; family 2 $9.20 / family 5 $18.30",
     "priceTier": "$",
     "url": "https://recandsport.ccc.govt.nz/summer-pool-parties/",
-    "description": "Family pool party with activities and ice cream while stocks last. Spectators free; normal pool entry applies.",
+    "description": "Do not plan a visit for 16 January without confirmation. The council’s pool party programme lists this date, but its 8 December maintenance notice says outdoor pools reopen Monday 18 January. The event’s status has not been clarified. Check the council’s current Jellie Park closure notice at https://recandsport.ccc.govt.nz/jellie-park-maintenance-closure/. The separate 30 January event is still advertised.",
     "family": "Family",
     "pick": false,
     "indoor": false,
     "startTime": "12:00",
-    "endTime": "17:00"
+    "endTime": "17:00",
+    "time": "Advertised noon-5 pm; date not confirmed"
   },
   {
     "edition": "christchurch",
@@ -2620,6 +2621,196 @@
         "startTime": "11:00",
         "endTime": "11:40"
       }
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "christchurch-live-steamers-running-days-2027",
+    "title": "Christchurch Live Steamers miniature trains",
+    "date": "2027-01-17",
+    "region": "west",
+    "venue": "Christchurch Live Steamers, 621 McLeans Island Road",
+    "category": "festivals",
+    "type": "outdoor",
+    "cost": "$2 per ride, 6 rides $10, 12 rides $20; cash only",
+    "priceTier": "$",
+    "url": "https://www.clstrains.co.nz/events",
+    "description": "Ride volunteer-operated miniature trains. Children ride with an adult; enclosed shoes required. Cash only. Check the club’s latest update for weather cancellation.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "10:30",
+    "endTime": "14:30",
+    "occurrences": [
+      "2027-01-17",
+      "2027-02-07",
+      "2027-02-21"
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "halswell-miniature-railway-2027",
+    "title": "Halswell Miniature Trains",
+    "date": "2027-01-17",
+    "region": "south",
+    "venue": "Halswell Domain, car park off William Brittan Avenue",
+    "category": "festivals",
+    "type": "outdoor",
+    "cost": "$2 a ride for adults and children; 6 rides $10 or 12 rides $20",
+    "priceTier": "$",
+    "url": "https://csmee.org.nz/",
+    "description": "Climb aboard a miniature railway operated by volunteers. Enclosed shoes required; weather-dependent. Cash and EFTPOS accepted.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "13:00",
+    "endTime": "16:00",
+    "occurrences": [
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31",
+      "2027-02-07"
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "air-force-museum-summer-library-space-2027",
+    "title": "Summer Library Space at the Air Force Museum",
+    "date": "2027-01-01",
+    "region": "west",
+    "venue": "Air Force Museum of New Zealand, 45 Harvard Avenue, Wigram",
+    "category": "exhibitions",
+    "type": "kids",
+    "cost": "Free activity; museum free for NZ residents/citizens, international visitor admission applies",
+    "priceTier": "Free",
+    "url": "https://airforcemuseum.co.nz/events/summer-library-space/",
+    "description": "Take a break and read together in the summer library beside the Tall Tails exhibition in the Thérèse Angelo Wing.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": true,
+    "startTime": "09:30",
+    "endTime": "16:30",
+    "endDate": "2027-02-28",
+    "scheduleType": "ongoing"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "air-force-museum-imagination-station-2027",
+    "title": "Imagination Station at the Air Force Museum",
+    "date": "2027-01-12",
+    "region": "west",
+    "venue": "Air Force Museum of New Zealand, 45 Harvard Avenue, Wigram",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "$35 per child per session; bookings essential",
+    "priceTier": "$$",
+    "url": "https://airforcemuseum.co.nz/events/imagination-station-at-the-air-force-museum/",
+    "description": "Try LEGO Technic and robotics with Imagination Station. Junior ages 5-7 (10:30 am-noon) need a participating adult; senior ages 8+ (1-2:30 pm) require an adult onsite. Includes museum experience pack with simulator, Bristol Freighter, glider and stickers.",
+    "family": "Ages 5+ by session",
+    "pick": false,
+    "indoor": true,
+    "occurrences": [
+      {
+        "date": "2027-01-12",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "13:00",
+        "endTime": "14:30"
+      },
+      {
+        "date": "2027-01-14",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-14",
+        "startTime": "13:00",
+        "endTime": "14:30"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "13:00",
+        "endTime": "14:30"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "13:00",
+        "endTime": "14:30"
+      }
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "keep-cool-botanic-gardens-2027",
+    "title": "Keep Cool Out in Your Community - Botanic Gardens",
+    "date": "2027-01-22",
+    "region": "central",
+    "venue": "Children’s Playground, Christchurch Botanic Gardens, 14 Riccarton Avenue",
+    "category": "festivals",
+    "type": "outdoor",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6ae3cb23de300e00451ddf6e",
+    "description": "Find the library van for books, stories and games, and enjoy paddling at the playground. Children must be supervised by an adult; no lifeguards. Venue subject to extreme weather changes.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "09:00",
+    "endTime": "14:00"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "upper-riccarton-korean-holiday-storytime-2027",
+    "title": "Korean Holiday Storytime",
+    "date": "2027-01-05",
+    "region": "west",
+    "venue": "Upper Riccarton Library, 71 Main South Road, Sockburn",
+    "category": "festivals",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6ae79e0e0b801373af91c064",
+    "description": "Enjoy Korean stories, songs, rhymes and interactive activities. Drop in; no booking required.",
+    "family": "Family including babies and preschoolers",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:30",
+    "endTime": "11:30"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "conservation-korero-christchurch-art-gallery-2027",
+    "title": "Conservation Kōrero",
+    "date": "2027-01-30",
+    "region": "central",
+    "venue": "Christchurch Art Gallery, corner Worcester and Montreal Streets",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://christchurchartgallery.org.nz/events/conservation-korero",
+    "description": "Meet local conservation groups protecting native birds, explore activity tables and enjoy films and talks. Everyone welcome.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:30",
+    "endTime": "14:30",
+    "occurrences": [
+      "2027-01-30",
+      "2027-01-31"
     ]
   }
 ]
