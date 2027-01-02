@@ -203,7 +203,13 @@
     "indoor": false,
     "startTime": "12:00",
     "endTime": "16:00",
-    "priceTier": "Free"
+    "priceTier": "Free",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Kite_flying_day._%2819143772861%29.jpg/960px-Kite_flying_day._%2819143772861%29.jpg",
+    "imgAlt": "Giant colourful kites at New Brighton Kite Day in January 2015 (archive photo)",
+    "imgCredit": "Photo: Bernard Spragg NZ, Wikimedia Commons, CC0 (resized)",
+    "imgSource": "https://commons.wikimedia.org/wiki/File:Kite_flying_day._(19143772861).jpg",
+    "imgLicense": "CC0",
+    "imgLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "edition": "christchurch",
@@ -451,15 +457,14 @@
     "venue": "Canterbury Agricultural Park, Christchurch",
     "category": "sports",
     "type": "outdoor",
-    "cost": "Price TBC; spectators free",
+    "cost": "Standard prices: $45 adult (16+), $35 child (5–15), $10 Little Ninja Dojo (ages 1–5); free spectators; check fees and session availability",
     "url": "https://www.theninjarun.co.nz/events/the-ninja-run-christchurch",
-    "description": "Inflatable obstacle course for ages 5+. Children 5-7 need a ticketed supervisor aged 16+; minimum height 1.2 m. Final day closes 4 pm (last entry 3 pm).",
-    "family": "Ages 5+, minimum height 1.2 m",
+    "description": "Bounce through the outdoor inflatable obstacle course (main course ages 5+, minimum height 1.2 m; ages 5–7 must be accompanied by a full-ticket holder aged 16+). The Little Ninja Dojo offers one hour of supervised play for ages 1–5: advance booking recommended. Main course 9 am–5 pm 9–16 January; 9 am–4 pm on 17 January, last entry 3 pm. No cash on site; severe weather can pause or reschedule sessions.",
+    "family": "Dojo ages 1–5; main course ages 5+, min 1.2 m",
     "pick": false,
     "indoor": false,
     "startTime": "09:00",
-    "endTime": "19:00",
-    "priceUnknown": true,
+    "endTime": "17:00",
     "occurrences": [
       "2027-01-09",
       "2027-01-10",
@@ -479,7 +484,8 @@
     "imgAlt": "Children attempting a large purple and pink inflatable obstacle at a previous Ninja Run",
     "imgCredit": "Promotional photo: The Ninja Run (organiser)",
     "imgSource": "https://www.theninjarun.co.nz/events/the-ninja-run-christchurch",
-    "imgFit": "contain"
+    "imgFit": "contain",
+    "priceTier": "$"
   },
   {
     "edition": "christchurch",
@@ -1864,7 +1870,7 @@
   {
     "edition": "christchurch",
     "publicId": "summer-pool-party-jellie-park-2027",
-    "title": "Summer Pool Party - Jellie Park Recreation and Sport Centre",
+    "title": "Jellie Park Summer Pool Party - date unconfirmed",
     "date": "2027-01-16",
     "region": "west",
     "venue": "Jellie Park Recreation and Sport Centre",
@@ -1873,12 +1879,13 @@
     "cost": "$7.20 adult; $4.10 child under 16; family 2 $9.20 / family 5 $18.30",
     "priceTier": "$",
     "url": "https://recandsport.ccc.govt.nz/summer-pool-parties/",
-    "description": "Family pool party with activities and ice cream while stocks last. Spectators free; normal pool entry applies.",
+    "description": "Do not plan a visit for 16 January without confirmation. The council’s pool party programme lists this date, but its 8 December maintenance notice says outdoor pools reopen Monday 18 January. The event’s status has not been clarified. Check the council’s current Jellie Park closure notice at https://recandsport.ccc.govt.nz/jellie-park-maintenance-closure/. The separate 30 January event is still advertised.",
     "family": "Family",
     "pick": false,
     "indoor": false,
     "startTime": "12:00",
-    "endTime": "17:00"
+    "endTime": "17:00",
+    "time": "Advertised noon-5 pm; date not confirmed"
   },
   {
     "edition": "christchurch",
@@ -2374,5 +2381,436 @@
     "pick": false,
     "scheduleType": "ongoing",
     "endDate": "2027-01-31"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "teddy-bear-sleepover-bishopdale-2027",
+    "title": "Teddy Bear Sleepover at Bishopdale Library",
+    "date": "2027-01-18",
+    "region": "north",
+    "venue": "Ōrauwhata Bishopdale Library, 13 Bishopdale Court",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6ae3cb6bde300e00451ddf82",
+    "description": "Bring a favourite teddy for an overnight library adventure. Drop off the teddy on Monday 9 am-5 pm, then return on Tuesday 2:30-3 pm for pickup and storytime. Children with an adult.",
+    "family": "Ages 3-10",
+    "pick": false,
+    "indoor": true,
+    "startTime": "09:00",
+    "endTime": "17:00",
+    "occurrences": [
+      {
+        "date": "2027-01-18",
+        "startTime": "09:00",
+        "endTime": "17:00"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "14:30",
+        "endTime": "15:00"
+      }
+    ],
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "tech-time-play-turanga-january-2027",
+    "title": "Tech Time Play at Tūranga",
+    "date": "2027-01-18",
+    "region": "central",
+    "venue": "Tūranga, Hapori Community level 1, 60 Cathedral Square",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6b1b4530bc2a2300335669c6",
+    "description": "Drop in for hands-on digital play. Activities vary and may include coding, robots or other interactive technology. Sessions 18, 20, 21, 26 and 27 January, 2:30–4:30 pm.",
+    "family": "Ages 5+",
+    "pick": false,
+    "indoor": true,
+    "startTime": "14:30",
+    "endTime": "16:30",
+    "occurrences": [
+      "2027-01-18",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-26",
+      "2027-01-27"
+    ],
+    "priceTier": "Free"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "snow-fairy-christchurch-2027",
+    "title": "The Snow Fairy",
+    "date": "2027-01-22",
+    "region": "central",
+    "venue": "James Hay Theatre, Christchurch Town Hall, 86 Kilmore Street",
+    "category": "festivals",
+    "type": "culture",
+    "cost": "Price TBC; ticketing fees apply",
+    "url": "https://venuesotautahi.co.nz/whats-on/snow-fairy",
+    "description": "Family stage show about a snow fairy. Check ticket availability and age guidance with the venue before booking.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "11:00",
+    "priceUnknown": true
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "buskers-family-gala-2027",
+    "title": "World Buskers Festival: Family Gala",
+    "date": "2027-01-31",
+    "region": "central",
+    "venue": "Isaac Theatre Royal, 145 Gloucester Street, Christchurch",
+    "category": "festivals",
+    "type": "culture",
+    "cost": "Adult $41.50; child $31.50; family (2 adults, 2 children) $136; booking fees may apply",
+    "url": "https://isaactheatreroyal.co.nz/event-world-buskers-festival-family-gala-isaac-theatre-royal",
+    "description": "A mixture of comedy, circus tricks and live performers from the festival in one all-ages show. Doors open 2 pm; book tickets.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": true,
+    "startTime": "15:00",
+    "priceTier": "$$"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "fijian-flying-circus-2027",
+    "title": "Fijian Flying Circus",
+    "date": "2027-01-30",
+    "region": "central",
+    "venue": "Isaac Theatre Royal, 145 Gloucester Street, Christchurch",
+    "category": "festivals",
+    "type": "culture",
+    "cost": "From $46.50 to $62; booking fees may apply",
+    "url": "https://www.worldbuskersfestival.co.nz/performance/fijian-flying-circus/",
+    "description": "VOU Dance Fiji combines Fijian stories, aerial and floor acrobatics, dance and live rhythms. Two shows listed by the festival, at 2 pm and 7:30 pm.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": true,
+    "startTime": "14:00",
+    "priceTier": "$$",
+    "occurrences": [
+      {
+        "date": "2027-01-30",
+        "startTime": "14:00"
+      },
+      {
+        "date": "2027-01-30",
+        "startTime": "19:30"
+      }
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "junk-band-jam-workshop-2027",
+    "title": "Junk Band Jam workshop",
+    "date": "2027-01-27",
+    "region": "central",
+    "venue": "Altiora canopy, The Arts Centre, 25 Hereford Street",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Child ticket price TBC; accompanying adults free",
+    "url": "https://www.worldbuskersfestival.co.nz/performance/junk-band-jam-workshop/",
+    "description": "Make and decorate a musical instrument from everyday materials to take home. Ticketed workshop outside under the canopy; caregivers must supervise.",
+    "family": "Children with adult",
+    "pick": false,
+    "indoor": false,
+    "startTime": "10:00",
+    "endTime": "11:00",
+    "priceUnknown": true
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "seekers-makete-2027",
+    "title": "The Seekers Mākete",
+    "date": "2027-01-09",
+    "region": "central",
+    "venue": "Market Square, The Arts Centre, Worcester Boulevard, central Christchurch",
+    "category": "festivals",
+    "type": "festival",
+    "cost": "Free entry; stalls and food extra",
+    "url": "https://www.artscentre.org.nz/whats-on/the-seekers-makete",
+    "description": "Browse a Saturday market with local artisan stalls, food and live music in the Arts Centre courtyard.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": false,
+    "priceTier": "Free",
+    "startTime": "10:00",
+    "endTime": "15:00",
+    "occurrences": [
+      "2027-01-09",
+      "2027-01-16",
+      "2027-01-23",
+      "2027-01-30"
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "cubbin-up-and-away-march-2027",
+    "title": "Cubbin Theatre: Up and Away",
+    "date": "2027-03-10",
+    "region": "central",
+    "venue": "Cloisters Studio, The Arts Centre, Worcester Boulevard, central Christchurch",
+    "category": "exhibitions",
+    "type": "kids",
+    "cost": "$32.20 baby and caregiver; additional adult observer $20.70",
+    "url": "https://www.artscentre.org.nz/whats-on/up-and-away-autumn",
+    "description": "A small open-sided tent, sensory play and live performance created for pre-walking babies and their caregivers. Book a session at 10 am or 11 am; an additional 1 pm session runs Saturday 13 March. Each session lasts 40 minutes.",
+    "family": "Pre-walking babies with caregiver",
+    "pick": false,
+    "indoor": true,
+    "priceTier": "$$",
+    "startTime": "10:00",
+    "endTime": "10:40",
+    "occurrences": [
+      {
+        "date": "2027-03-10",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-10",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      },
+      {
+        "date": "2027-03-11",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-11",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      },
+      {
+        "date": "2027-03-12",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-12",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      },
+      {
+        "date": "2027-03-13",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-13",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      },
+      {
+        "date": "2027-03-13",
+        "startTime": "13:00",
+        "endTime": "13:40"
+      },
+      {
+        "date": "2027-03-14",
+        "startTime": "10:00",
+        "endTime": "10:40"
+      },
+      {
+        "date": "2027-03-14",
+        "startTime": "11:00",
+        "endTime": "11:40"
+      }
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "christchurch-live-steamers-running-days-2027",
+    "title": "Christchurch Live Steamers miniature trains",
+    "date": "2027-01-17",
+    "region": "west",
+    "venue": "Christchurch Live Steamers, 621 McLeans Island Road",
+    "category": "festivals",
+    "type": "outdoor",
+    "cost": "$2 per ride, 6 rides $10, 12 rides $20; cash only",
+    "priceTier": "$",
+    "url": "https://www.clstrains.co.nz/events",
+    "description": "Ride volunteer-operated miniature trains. Children ride with an adult; enclosed shoes required. Cash only. Check the club’s latest update for weather cancellation.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "10:30",
+    "endTime": "14:30",
+    "occurrences": [
+      "2027-01-17",
+      "2027-02-07",
+      "2027-02-21"
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "halswell-miniature-railway-2027",
+    "title": "Halswell Miniature Trains",
+    "date": "2027-01-17",
+    "region": "south",
+    "venue": "Halswell Domain, car park off William Brittan Avenue",
+    "category": "festivals",
+    "type": "outdoor",
+    "cost": "$2 a ride for adults and children; 6 rides $10 or 12 rides $20",
+    "priceTier": "$",
+    "url": "https://csmee.org.nz/",
+    "description": "Climb aboard a miniature railway operated by volunteers. Enclosed shoes required; weather-dependent. Cash and EFTPOS accepted.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "13:00",
+    "endTime": "16:00",
+    "occurrences": [
+      "2027-01-17",
+      "2027-01-24",
+      "2027-01-31",
+      "2027-02-07"
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "air-force-museum-summer-library-space-2027",
+    "title": "Summer Library Space at the Air Force Museum",
+    "date": "2027-01-01",
+    "region": "west",
+    "venue": "Air Force Museum of New Zealand, 45 Harvard Avenue, Wigram",
+    "category": "exhibitions",
+    "type": "kids",
+    "cost": "Free activity; museum free for NZ residents/citizens, international visitor admission applies",
+    "priceTier": "Free",
+    "url": "https://airforcemuseum.co.nz/events/summer-library-space/",
+    "description": "Take a break and read together in the summer library beside the Tall Tails exhibition in the Thérèse Angelo Wing.",
+    "family": "All ages",
+    "pick": false,
+    "indoor": true,
+    "startTime": "09:30",
+    "endTime": "16:30",
+    "endDate": "2027-02-28",
+    "scheduleType": "ongoing"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "air-force-museum-imagination-station-2027",
+    "title": "Imagination Station at the Air Force Museum",
+    "date": "2027-01-12",
+    "region": "west",
+    "venue": "Air Force Museum of New Zealand, 45 Harvard Avenue, Wigram",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "$35 per child per session; bookings essential",
+    "priceTier": "$$",
+    "url": "https://airforcemuseum.co.nz/events/imagination-station-at-the-air-force-museum/",
+    "description": "Try LEGO Technic and robotics with Imagination Station. Junior ages 5-7 (10:30 am-noon) need a participating adult; senior ages 8+ (1-2:30 pm) require an adult onsite. Includes museum experience pack with simulator, Bristol Freighter, glider and stickers.",
+    "family": "Ages 5+ by session",
+    "pick": false,
+    "indoor": true,
+    "occurrences": [
+      {
+        "date": "2027-01-12",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-12",
+        "startTime": "13:00",
+        "endTime": "14:30"
+      },
+      {
+        "date": "2027-01-14",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-14",
+        "startTime": "13:00",
+        "endTime": "14:30"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-19",
+        "startTime": "13:00",
+        "endTime": "14:30"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "10:30",
+        "endTime": "12:00"
+      },
+      {
+        "date": "2027-01-21",
+        "startTime": "13:00",
+        "endTime": "14:30"
+      }
+    ]
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "keep-cool-botanic-gardens-2027",
+    "title": "Keep Cool Out in Your Community - Botanic Gardens",
+    "date": "2027-01-22",
+    "region": "central",
+    "venue": "Children’s Playground, Christchurch Botanic Gardens, 14 Riccarton Avenue",
+    "category": "festivals",
+    "type": "outdoor",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6ae3cb23de300e00451ddf6e",
+    "description": "Find the library van for books, stories and games, and enjoy paddling at the playground. Children must be supervised by an adult; no lifeguards. Venue subject to extreme weather changes.",
+    "family": "Family",
+    "pick": false,
+    "indoor": false,
+    "startTime": "09:00",
+    "endTime": "14:00"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "upper-riccarton-korean-holiday-storytime-2027",
+    "title": "Korean Holiday Storytime",
+    "date": "2027-01-05",
+    "region": "west",
+    "venue": "Upper Riccarton Library, 71 Main South Road, Sockburn",
+    "category": "festivals",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://christchurch.bibliocommons.com/v2/events/6ae79e0e0b801373af91c064",
+    "description": "Enjoy Korean stories, songs, rhymes and interactive activities. Drop in; no booking required.",
+    "family": "Family including babies and preschoolers",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:30",
+    "endTime": "11:30"
+  },
+  {
+    "edition": "christchurch",
+    "publicId": "conservation-korero-christchurch-art-gallery-2027",
+    "title": "Conservation Kōrero",
+    "date": "2027-01-30",
+    "region": "central",
+    "venue": "Christchurch Art Gallery, corner Worcester and Montreal Streets",
+    "category": "workshops",
+    "type": "kids",
+    "cost": "Free",
+    "priceTier": "Free",
+    "url": "https://christchurchartgallery.org.nz/events/conservation-korero",
+    "description": "Meet local conservation groups protecting native birds, explore activity tables and enjoy films and talks. Everyone welcome.",
+    "family": "Family",
+    "pick": false,
+    "indoor": true,
+    "startTime": "10:30",
+    "endTime": "14:30",
+    "occurrences": [
+      "2027-01-30",
+      "2027-01-31"
+    ]
   }
 ]
